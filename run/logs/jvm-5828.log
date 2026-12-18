@@ -1,0 +1,1157 @@
+[2026-12-14T17:53:42.791+0300][0.004s][11664][info][os,thread] The SetThreadDescription API is available.
+[2026-12-14T17:53:42.794+0300][0.008s][11664][info][gc       ] Using G1
+[2026-12-14T17:53:42.794+0300][0.008s][11664][info][os,thread] Thread "GC Thread#0" started (tid: 17004, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.794+0300][0.008s][11664][info][os,thread] Thread "G1 Main Marker" started (tid: 4304, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.794+0300][0.008s][11664][info][os,thread] Thread "G1 Conc#0" started (tid: 8088, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.794+0300][0.008s][17004][info][os,thread] Thread is alive (tid: 17004, stacksize: 1024k).
+[2026-12-14T17:53:42.794+0300][0.008s][4304 ][info][os,thread] Thread is alive (tid: 4304, stacksize: 1024k).
+[2026-12-14T17:53:42.794+0300][0.008s][8088 ][info][os,thread] Thread is alive (tid: 8088, stacksize: 1024k).
+[2026-12-14T17:53:42.795+0300][0.009s][11664][info][os,thread] Thread "G1 Refine#0" started (tid: 14592, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.795+0300][0.009s][11664][info][os,thread] Thread "G1 Service" started (tid: 24004, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.795+0300][0.009s][14592][info][os,thread] Thread is alive (tid: 14592, stacksize: 1024k).
+[2026-12-14T17:53:42.795+0300][0.009s][24004][info][os,thread] Thread is alive (tid: 24004, stacksize: 1024k).
+[2026-12-14T17:53:42.800+0300][0.015s][11664][info][os,thread] Thread "ArchiveWorkerThread" started (tid: 35152, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.801+0300][0.015s][35152][info][os,thread] Thread is alive (tid: 35152, stacksize: 1024k).
+[2026-12-14T17:53:42.801+0300][0.015s][35152][info][os,thread] Thread "ArchiveWorkerThread" started (tid: 15136, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.801+0300][0.015s][35152][info][os,thread] Thread "ArchiveWorkerThread" started (tid: 34776, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.801+0300][0.015s][15136][info][os,thread] Thread is alive (tid: 15136, stacksize: 1024k).
+[2026-12-14T17:53:42.801+0300][0.015s][34776][info][os,thread] Thread is alive (tid: 34776, stacksize: 1024k).
+[2026-12-14T17:53:42.801+0300][0.015s][15136][info][os,thread] Thread finished (tid: 15136).
+[2026-12-14T17:53:42.801+0300][0.015s][34776][info][os,thread] Thread finished (tid: 34776).
+[2026-12-14T17:53:42.801+0300][0.015s][35152][info][os,thread] Thread finished (tid: 35152).
+[2026-12-14T17:53:42.802+0300][0.017s][11664][info][os,thread] Thread "VM Periodic Task Thread" started (tid: 11408, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.803+0300][0.017s][11408][info][os,thread] Thread is alive (tid: 11408, stacksize: 1024k).
+[2026-12-14T17:53:42.804+0300][0.018s][11664][info][os,thread] Thread "VM Thread" started (tid: 6960, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.804+0300][0.018s][6960 ][info][os,thread] Thread is alive (tid: 6960, stacksize: 1024k).
+[2026-12-14T17:53:42.811+0300][0.024s][11664][info][os,thread] Thread "Unknown thread" started (tid: 35376, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.811+0300][0.024s][11664][info][os,thread] Thread "Unknown thread" started (tid: 10788, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.811+0300][0.024s][35376][info][os,thread] Thread is alive (tid: 35376, stacksize: 1024k).
+[2026-12-14T17:53:42.811+0300][0.024s][10788][info][os,thread] Thread is alive (tid: 10788, stacksize: 1024k).
+[2026-12-14T17:53:42.811+0300][0.024s][11664][info][os,thread] Thread "Unknown thread" started (tid: 17648, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.811+0300][0.024s][17648][info][os,thread] Thread is alive (tid: 17648, stacksize: 1024k).
+[2026-12-14T17:53:42.811+0300][0.024s][11664][info][os,thread] Thread "Unknown thread" started (tid: 23884, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.811+0300][0.024s][11664][info][os,thread] Thread "Unknown thread" started (tid: 27200, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.811+0300][0.024s][23884][info][os,thread] Thread is alive (tid: 23884, stacksize: 1024k).
+[2026-12-14T17:53:42.811+0300][0.024s][11664][info][os,thread] Thread "Unknown thread" started (tid: 25576, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.811+0300][0.024s][27200][info][os,thread] Thread is alive (tid: 27200, stacksize: 1024k).
+[2026-12-14T17:53:42.811+0300][0.025s][11664][info][os,thread] Thread "Unknown thread" started (tid: 18760, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.811+0300][0.025s][25576][info][os,thread] Thread is alive (tid: 25576, stacksize: 1024k).
+[2026-12-14T17:53:42.811+0300][0.025s][18760][info][os,thread] Thread is alive (tid: 18760, stacksize: 1024k).
+[2026-12-14T17:53:42.874+0300][0.088s][18760][info][os,thread] Thread "Unknown thread" started (tid: 31036, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.874+0300][0.088s][31036][info][os,thread] Thread is alive (tid: 31036, stacksize: 1024k).
+[2026-12-14T17:53:42.883+0300][0.096s][11664][info][os,thread] Thread "Unknown thread" started (tid: 20152, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.883+0300][0.097s][20152][info][os,thread] Thread is alive (tid: 20152, stacksize: 1024k).
+[2026-12-14T17:53:42.885+0300][0.099s][11664][info][os,thread] Thread "Unknown thread" started (tid: 18076, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.885+0300][0.099s][18076][info][os,thread] Thread is alive (tid: 18076, stacksize: 1024k).
+[2026-12-14T17:53:42.886+0300][0.100s][11664][info][library  ] Failed to find JNI_OnLoad_net in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:42.887+0300][0.100s][11664][info][library  ] Loaded library C:\Users\CleanUser\.jdks\openjdk-25.0.2\bin\net.dll, handle 0x00007ffc78fc0000
+[2026-12-14T17:53:42.887+0300][0.100s][11664][info][library  ] Found JNI_OnLoad in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:42.888+0300][0.101s][11664][info][library  ] Failed to find JNI_OnLoad_nio in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:42.888+0300][0.102s][11664][info][library  ] Loaded library C:\Users\CleanUser\.jdks\openjdk-25.0.2\bin\nio.dll, handle 0x00007ffc77020000
+[2026-12-14T17:53:42.888+0300][0.102s][11664][info][library  ] Found JNI_OnLoad in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.888+0300][0.102s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_initIDs in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.888+0300][0.102s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetFileAttributesEx0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.895+0300][0.108s][31036][info][os,thread] Thread "Unknown thread" started (tid: 14456, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.895+0300][0.109s][14456][info][os,thread] Thread is alive (tid: 14456, stacksize: 1024k).
+[2026-12-14T17:53:42.896+0300][0.110s][11664][info][library  ] Failed to find JNI_OnLoad_zip in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:42.897+0300][0.110s][11664][info][library  ] Loaded library C:\Users\CleanUser\.jdks\openjdk-25.0.2\bin\zip.dll, handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.897+0300][0.111s][11664][info][library  ] Failed to find JNI_OnLoad in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.897+0300][0.111s][11664][info][library  ] Found Java_java_util_zip_Inflater_initIDs in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.897+0300][0.111s][11664][info][library  ] Found Java_java_util_zip_Inflater_init in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.897+0300][0.111s][11664][info][library  ] Found Java_java_util_zip_Inflater_inflateBytesBytes in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.898+0300][0.111s][11664][info][library  ] Found Java_java_util_zip_Inflater_reset in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.902+0300][0.116s][11664][info][library  ] Failed to find JNI_OnLoad_zip in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:42.904+0300][0.117s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_CreateFile0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.904+0300][0.117s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_CreateFile0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.904+0300][0.118s][11664][info][library  ] Failed to find JNI_OnLoad_net in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Failed to find JNI_OnLoad_nio in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Found Java_sun_nio_ch_IOUtil_initIDs in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Found Java_sun_nio_ch_IOUtil_iovMax in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Found Java_sun_nio_ch_IOUtil_writevMax in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_allocationGranularity0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_allocationGranularity0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_maxDirectTransferSize0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.905+0300][0.118s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_maxDirectTransferSize0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.906+0300][0.119s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_read0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.906+0300][0.119s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_read0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.906+0300][0.119s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_available0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.906+0300][0.119s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_available0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.909+0300][0.123s][18760][info][os,thread] Thread "Unknown thread" started (tid: 31108, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:42.909+0300][0.123s][31108][info][os,thread] Thread is alive (tid: 31108, stacksize: 1024k).
+[2026-12-14T17:53:42.915+0300][0.129s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetFullPathName0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.915+0300][0.129s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetFullPathName0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.916+0300][0.129s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_FindFirstFile0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.916+0300][0.129s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_FindFirstFile0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.916+0300][0.130s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_FindClose in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.916+0300][0.130s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_FindClose in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.952+0300][0.165s][11664][info][library  ] Failed to find JNI_OnLoad_jimage in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:42.952+0300][0.166s][11664][info][library  ] Loaded library C:\Users\CleanUser\.jdks\openjdk-25.0.2\bin\jimage.dll, handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:42.952+0300][0.166s][11664][info][library  ] Failed to find JNI_OnLoad in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:42.952+0300][0.166s][11664][info][library  ] Failed to find Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:42.952+0300][0.166s][11664][info][library  ] Failed to find Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:42.952+0300][0.166s][11664][info][library  ] Found Java_jdk_internal_jimage_NativeImageBuffer_getNativeMap in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.082+0300][0.297s][11664][info][library  ] Found Java_java_util_zip_Inflater_end in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.277+0300][0.491s][11664][info][library  ] Failed to find JNI_OnLoad_net in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:43.278+0300][0.491s][11664][info][library  ] Failed to find Java_java_net_InetAddress_init in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_InetAddress_init in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_InetAddress_init in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Found Java_java_net_InetAddress_init in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_InetAddress_isIPv6Supported in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_InetAddress_isIPv6Supported in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_InetAddress_isIPv6Supported in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Found Java_java_net_InetAddress_isIPv6Supported in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_InetAddress_isIPv4Available in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_InetAddress_isIPv4Available in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_InetAddress_isIPv4Available in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Found Java_java_net_InetAddress_isIPv4Available in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_Inet6AddressImpl_getLocalHostName in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_Inet6AddressImpl_getLocalHostName in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Failed to find Java_java_net_Inet6AddressImpl_getLocalHostName in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.278+0300][0.492s][11664][info][library  ] Found Java_java_net_Inet6AddressImpl_getLocalHostName in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet6AddressImpl_lookupAllHostAddr in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet6AddressImpl_lookupAllHostAddr in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet6AddressImpl_lookupAllHostAddr in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Found Java_java_net_Inet6AddressImpl_lookupAllHostAddr in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet4Address_init in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet4Address_init in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet4Address_init in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Found Java_java_net_Inet4Address_init in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet6Address_init in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet6Address_init in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Failed to find Java_java_net_Inet6Address_init in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.282+0300][0.496s][11664][info][library  ] Found Java_java_net_Inet6Address_init in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.309+0300][0.523s][6960 ][info][os,thread] Thread "GC Thread#1" started (tid: 29536, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.523s][6960 ][info][os,thread] Thread "GC Thread#2" started (tid: 30728, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.523s][6960 ][info][os,thread] Thread "GC Thread#3" started (tid: 22816, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.523s][6960 ][info][os,thread] Thread "GC Thread#4" started (tid: 29960, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.523s][6960 ][info][os,thread] Thread "GC Thread#5" started (tid: 16172, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.523s][29536][info][os,thread] Thread is alive (tid: 29536, stacksize: 1024k).
+[2026-12-14T17:53:43.309+0300][0.523s][6960 ][info][os,thread] Thread "GC Thread#6" started (tid: 11000, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.523s][6960 ][info][os,thread] Thread "GC Thread#7" started (tid: 16020, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.523s][22816][info][os,thread] Thread is alive (tid: 22816, stacksize: 1024k).
+[2026-12-14T17:53:43.309+0300][0.523s][6960 ][info][os,thread] Thread "GC Thread#8" started (tid: 9412, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.523s][30728][info][os,thread] Thread is alive (tid: 30728, stacksize: 1024k).
+[2026-12-14T17:53:43.309+0300][0.523s][29960][info][os,thread] Thread is alive (tid: 29960, stacksize: 1024k).
+[2026-12-14T17:53:43.309+0300][0.523s][16172][info][os,thread] Thread is alive (tid: 16172, stacksize: 1024k).
+[2026-12-14T17:53:43.309+0300][0.523s][11000][info][os,thread] Thread is alive (tid: 11000, stacksize: 1024k).
+[2026-12-14T17:53:43.309+0300][0.524s][6960 ][info][os,thread] Thread "GC Thread#9" started (tid: 15716, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.309+0300][0.524s][16020][info][os,thread] Thread is alive (tid: 16020, stacksize: 1024k).
+[2026-12-14T17:53:43.310+0300][0.524s][9412 ][info][os,thread] Thread is alive (tid: 9412, stacksize: 1024k).
+[2026-12-14T17:53:43.312+0300][0.526s][15716][info][os,thread] Thread is alive (tid: 15716, stacksize: 1024k).
+[2026-12-14T17:53:43.312+0300][0.527s][6960 ][info][gc       ] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 57M->18M(516M) 3.697ms
+[2026-12-14T17:53:43.312+0300][0.527s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 504649300 ns, Reaching safepoint: 5800 ns, At safepoint: 3726800 ns, Leaving safepoint: 2800 ns, Total: 3735400 ns, Threads: 0 runnable, 13 total
+[2026-12-14T17:53:43.349+0300][0.563s][11664][info][library  ] Failed to find JNI_OnLoad_management in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:43.350+0300][0.564s][11664][info][library  ] Loaded library C:\Users\CleanUser\.jdks\openjdk-25.0.2\bin\management.dll, handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.350+0300][0.564s][11664][info][library  ] Found JNI_OnLoad in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.351+0300][0.564s][11664][info][library  ] Failed to find JNI_OnLoad_management_ext in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:43.351+0300][0.565s][11664][info][library  ] Loaded library C:\Users\CleanUser\.jdks\openjdk-25.0.2\bin\management_ext.dll, handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.351+0300][0.565s][11664][info][library  ] Found JNI_OnLoad in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.352+0300][0.566s][11664][info][library  ] Failed to find Java_sun_management_VMManagementImpl_getVersion0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.352+0300][0.566s][11664][info][library  ] Failed to find Java_sun_management_VMManagementImpl_getVersion0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.352+0300][0.566s][11664][info][library  ] Found Java_sun_management_VMManagementImpl_getVersion0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.352+0300][0.566s][11664][info][library  ] Failed to find Java_sun_management_VMManagementImpl_initOptionalSupportFields in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.352+0300][0.566s][11664][info][library  ] Failed to find Java_sun_management_VMManagementImpl_initOptionalSupportFields in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.352+0300][0.566s][11664][info][library  ] Found Java_sun_management_VMManagementImpl_initOptionalSupportFields in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.354+0300][0.567s][11664][info][library  ] Failed to find Java_sun_management_VMManagementImpl_getStartupTime in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.354+0300][0.567s][11664][info][library  ] Failed to find Java_sun_management_VMManagementImpl_getStartupTime in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.354+0300][0.567s][11664][info][library  ] Found Java_sun_management_VMManagementImpl_getStartupTime in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.360+0300][0.573s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_CreateDirectory0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.360+0300][0.573s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_CreateDirectory0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.360+0300][0.573s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_CreateDirectory0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.360+0300][0.573s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_CreateDirectory0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.371+0300][0.585s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_FindNextFile0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.371+0300][0.585s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_FindNextFile0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.371+0300][0.585s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_FindNextFile0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.371+0300][0.585s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_FindNextFile0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.372+0300][0.585s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_DeleteFile0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.372+0300][0.585s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_DeleteFile0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.372+0300][0.585s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_DeleteFile0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.372+0300][0.585s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_DeleteFile0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.373+0300][0.587s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_MoveFileEx0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.373+0300][0.587s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_MoveFileEx0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.373+0300][0.587s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_MoveFileEx0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.373+0300][0.587s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_MoveFileEx0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.376+0300][0.590s][11664][info][os,thread] Thread "Unknown thread" started (tid: 33852, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.376+0300][0.590s][33852][info][os,thread] Thread is alive (tid: 33852, stacksize: 1024k).
+[2026-12-14T17:53:43.376+0300][0.590s][33852][info][library  ] Failed to find JNI_OnLoad_zip in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:43.378+0300][0.591s][33852][info][library  ] Failed to find Java_java_util_zip_Deflater_init in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.378+0300][0.591s][33852][info][library  ] Found Java_java_util_zip_Deflater_init in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.378+0300][0.592s][33852][info][library  ] Failed to find Java_java_util_zip_Deflater_deflateBytesBytes in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.378+0300][0.592s][33852][info][library  ] Found Java_java_util_zip_Deflater_deflateBytesBytes in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.379+0300][0.592s][33852][info][library  ] Failed to find Java_java_util_zip_Deflater_end in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.379+0300][0.592s][33852][info][library  ] Found Java_java_util_zip_Deflater_end in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.379+0300][0.593s][33852][info][os,thread] JavaThread exiting (name: "Log4j2-TF-1-RollingFileManager-1", tid: 33852).
+[2026-12-14T17:53:43.379+0300][0.593s][33852][info][os,thread] Thread finished (tid: 33852).
+[2026-12-14T17:53:43.386+0300][0.600s][11664][info][os,thread] Thread "Unknown thread" started (tid: 31624, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.386+0300][0.600s][31624][info][os,thread] Thread is alive (tid: 31624, stacksize: 1024k).
+[2026-12-14T17:53:43.392+0300][0.605s][31624][info][os,thread] JavaThread exiting (name: "Log4j2-TF-2-RollingFileManager-2", tid: 31624).
+[2026-12-14T17:53:43.392+0300][0.606s][31624][info][os,thread] Thread finished (tid: 31624).
+[2026-12-14T17:53:43.438+0300][0.651s][11664][info][os,thread] Thread "Unknown thread" started (tid: 23112, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.438+0300][0.651s][23112][info][os,thread] Thread is alive (tid: 23112, stacksize: 1024k).
+[2026-12-14T17:53:43.438+0300][0.652s][23112][info][os,thread] Thread "Unknown thread" started (tid: 26932, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.438+0300][0.652s][26932][info][os,thread] Thread is alive (tid: 26932, stacksize: 1024k).
+[2026-12-14T17:53:43.438+0300][0.652s][26932][info][os,thread] Thread "Unknown thread" started (tid: 13612, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.439+0300][0.652s][13612][info][os,thread] Thread is alive (tid: 13612, stacksize: 1024k).
+[2026-12-14T17:53:43.439+0300][0.652s][13612][info][os,thread] Thread "Unknown thread" started (tid: 28688, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.439+0300][0.652s][28688][info][os,thread] Thread is alive (tid: 28688, stacksize: 1024k).
+[2026-12-14T17:53:43.439+0300][0.652s][28688][info][os,thread] Thread "Unknown thread" started (tid: 26648, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.439+0300][0.652s][26648][info][os,thread] Thread is alive (tid: 26648, stacksize: 1024k).
+[2026-12-14T17:53:43.439+0300][0.652s][26648][info][os,thread] Thread "Unknown thread" started (tid: 31008, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.439+0300][0.652s][31008][info][os,thread] Thread is alive (tid: 31008, stacksize: 1024k).
+[2026-12-14T17:53:43.439+0300][0.653s][31008][info][os,thread] Thread "Unknown thread" started (tid: 29772, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.439+0300][0.653s][29772][info][os,thread] Thread is alive (tid: 29772, stacksize: 1024k).
+[2026-12-14T17:53:43.439+0300][0.653s][29772][info][os,thread] Thread "Unknown thread" started (tid: 12936, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.440+0300][0.653s][12936][info][os,thread] Thread is alive (tid: 12936, stacksize: 1024k).
+[2026-12-14T17:53:43.440+0300][0.653s][12936][info][os,thread] Thread "Unknown thread" started (tid: 32808, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.440+0300][0.653s][32808][info][os,thread] Thread is alive (tid: 32808, stacksize: 1024k).
+[2026-12-14T17:53:43.440+0300][0.653s][32808][info][os,thread] Thread "Unknown thread" started (tid: 26008, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.440+0300][0.653s][26008][info][os,thread] Thread is alive (tid: 26008, stacksize: 1024k).
+[2026-12-14T17:53:43.440+0300][0.653s][26008][info][os,thread] Thread "Unknown thread" started (tid: 35832, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.440+0300][0.653s][35832][info][os,thread] Thread is alive (tid: 35832, stacksize: 1024k).
+[2026-12-14T17:53:43.440+0300][0.653s][35832][info][os,thread] Thread "Unknown thread" started (tid: 35188, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.440+0300][0.653s][35188][info][os,thread] Thread is alive (tid: 35188, stacksize: 1024k).
+[2026-12-14T17:53:43.462+0300][0.676s][12936][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-8", tid: 12936).
+[2026-12-14T17:53:43.462+0300][0.676s][29772][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-7", tid: 29772).
+[2026-12-14T17:53:43.462+0300][0.676s][26008][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-10", tid: 26008).
+[2026-12-14T17:53:43.462+0300][0.676s][31008][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-6", tid: 31008).
+[2026-12-14T17:53:43.462+0300][0.676s][32808][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-9", tid: 32808).
+[2026-12-14T17:53:43.462+0300][0.676s][35188][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-12", tid: 35188).
+[2026-12-14T17:53:43.462+0300][0.676s][28688][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-4", tid: 28688).
+[2026-12-14T17:53:43.462+0300][0.676s][26932][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-2", tid: 26932).
+[2026-12-14T17:53:43.462+0300][0.676s][23112][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-1", tid: 23112).
+[2026-12-14T17:53:43.462+0300][0.676s][35832][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-11", tid: 35832).
+[2026-12-14T17:53:43.462+0300][0.676s][13612][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-3", tid: 13612).
+[2026-12-14T17:53:43.462+0300][0.676s][26648][info][os,thread] JavaThread exiting (name: "ForkJoinPool-1-worker-5", tid: 26648).
+[2026-12-14T17:53:43.462+0300][0.676s][12936][info][os,thread] Thread finished (tid: 12936).
+[2026-12-14T17:53:43.462+0300][0.676s][29772][info][os,thread] Thread finished (tid: 29772).
+[2026-12-14T17:53:43.462+0300][0.676s][26008][info][os,thread] Thread finished (tid: 26008).
+[2026-12-14T17:53:43.462+0300][0.676s][31008][info][os,thread] Thread finished (tid: 31008).
+[2026-12-14T17:53:43.462+0300][0.676s][32808][info][os,thread] Thread finished (tid: 32808).
+[2026-12-14T17:53:43.462+0300][0.676s][35188][info][os,thread] Thread finished (tid: 35188).
+[2026-12-14T17:53:43.462+0300][0.676s][28688][info][os,thread] Thread finished (tid: 28688).
+[2026-12-14T17:53:43.462+0300][0.676s][26932][info][os,thread] Thread finished (tid: 26932).
+[2026-12-14T17:53:43.462+0300][0.676s][23112][info][os,thread] Thread finished (tid: 23112).
+[2026-12-14T17:53:43.462+0300][0.676s][35832][info][os,thread] Thread finished (tid: 35832).
+[2026-12-14T17:53:43.462+0300][0.676s][13612][info][os,thread] Thread finished (tid: 13612).
+[2026-12-14T17:53:43.462+0300][0.676s][26648][info][os,thread] Thread finished (tid: 26648).
+[2026-12-14T17:53:43.496+0300][0.710s][11664][info][os,thread] Thread "Unknown thread" started (tid: 24192, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:43.496+0300][0.710s][24192][info][os,thread] Thread is alive (tid: 24192, stacksize: 1024k).
+[2026-12-14T17:53:43.500+0300][0.713s][24192][info][os,thread] JavaThread exiting (name: "Timer-0", tid: 24192).
+[2026-12-14T17:53:43.500+0300][0.713s][24192][info][os,thread] Thread finished (tid: 24192).
+[2026-12-14T17:53:43.520+0300][0.734s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_size0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.520+0300][0.734s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_size0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.520+0300][0.734s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_size0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.520+0300][0.734s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_size0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.520+0300][0.734s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_pread0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.520+0300][0.734s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_pread0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.520+0300][0.734s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_pread0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.520+0300][0.734s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_pread0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetFileSecurity0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetFileSecurity0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetFileSecurity0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetFileSecurity0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentProcess in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentProcess in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentProcess in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentProcess in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_OpenProcessToken in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_OpenProcessToken in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_OpenProcessToken in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_OpenProcessToken in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentThread in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentThread in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentThread in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetCurrentThread in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_OpenThreadToken in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_OpenThreadToken in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.522+0300][0.736s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_OpenThreadToken in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_OpenThreadToken in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_DuplicateTokenEx in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_DuplicateTokenEx in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_DuplicateTokenEx in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_DuplicateTokenEx in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_AccessCheck in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_AccessCheck in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_AccessCheck in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.522+0300][0.737s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_AccessCheck in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.523+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_CloseHandle in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.523+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_CloseHandle in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.523+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_CloseHandle in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.523+0300][0.737s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_CloseHandle in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.523+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumePathName0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.523+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumePathName0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.523+0300][0.737s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumePathName0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.523+0300][0.737s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumePathName0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.524+0300][0.738s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumeInformation0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.524+0300][0.738s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumeInformation0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.524+0300][0.738s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumeInformation0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.524+0300][0.738s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetVolumeInformation0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.524+0300][0.738s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetDriveType0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.524+0300][0.738s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetDriveType0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.524+0300][0.738s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetDriveType0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.524+0300][0.738s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetDriveType0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.621+0300][0.835s][11664][info][library  ] Failed to find JNI_OnLoad_net in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:43.621+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_init in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.621+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_init in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.622+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_init in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.622+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_init in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.622+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_init in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.622+0300][0.835s][11664][info][library  ] Found Java_java_net_NetworkInterface_init in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.622+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getAll in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.622+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getAll in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.622+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getAll in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.622+0300][0.835s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getAll in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.622+0300][0.836s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getAll in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.622+0300][0.836s][11664][info][library  ] Found Java_java_net_NetworkInterface_getAll in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_isLoopback0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_isLoopback0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_isLoopback0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_isLoopback0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_isLoopback0 in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Found Java_java_net_NetworkInterface_isLoopback0 in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getMacAddr0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getMacAddr0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getMacAddr0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getMacAddr0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Failed to find Java_java_net_NetworkInterface_getMacAddr0 in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:43.623+0300][0.837s][11664][info][library  ] Found Java_java_net_NetworkInterface_getMacAddr0 in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:43.991+0300][1.205s][6960 ][info][gc       ] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 238M->36M(516M) 8.909ms
+[2026-12-14T17:53:43.991+0300][1.205s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 669020600 ns, Reaching safepoint: 2300 ns, At safepoint: 8960400 ns, Leaving safepoint: 1600 ns, Total: 8964300 ns, Threads: 0 runnable, 13 total
+[2026-12-14T17:53:44.036+0300][1.250s][14456][info][codecache] Triggering threshold (12.750%) GC due to allocating 15.000% since last unloading (0.000% used -> 15.000% used)
+[2026-12-14T17:53:44.043+0300][1.257s][6960 ][info][gc       ] GC(2) Pause Young (Concurrent Start) (CodeCache GC Threshold) 80M->41M(516M) 6.574ms
+[2026-12-14T17:53:44.043+0300][1.257s][6960 ][info][safepoint] Safepoint "G1TryInitiateConcMark", Time since last: 45593900 ns, Reaching safepoint: 13400 ns, At safepoint: 6620000 ns, Leaving safepoint: 4600 ns, Total: 6638000 ns, Threads: 1 runnable, 13 total
+[2026-12-14T17:53:44.043+0300][1.257s][4304 ][info][gc       ] GC(3) Concurrent Mark Cycle
+[2026-12-14T17:53:44.043+0300][1.257s][4304 ][info][os,thread] Thread "G1 Conc#1" started (tid: 33004, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:44.043+0300][1.257s][4304 ][info][os,thread] Thread "G1 Conc#2" started (tid: 25384, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:44.043+0300][1.257s][33004][info][os,thread] Thread is alive (tid: 33004, stacksize: 1024k).
+[2026-12-14T17:53:44.043+0300][1.257s][25384][info][os,thread] Thread is alive (tid: 25384, stacksize: 1024k).
+[2026-12-14T17:53:44.049+0300][1.263s][6960 ][info][codecache] Unknown code cache pressure; don't age code
+[2026-12-14T17:53:44.049+0300][1.263s][6960 ][info][gc       ] GC(3) Pause Remark 47M->47M(160M) 0.986ms
+[2026-12-14T17:53:44.049+0300][1.263s][6960 ][info][safepoint] Safepoint "G1PauseRemark", Time since last: 4737300 ns, Reaching safepoint: 12900 ns, At safepoint: 1001000 ns, Leaving safepoint: 6200 ns, Total: 1020100 ns, Threads: 1 runnable, 13 total
+[2026-12-14T17:53:44.050+0300][1.264s][6960 ][info][gc       ] GC(3) Pause Cleanup 49M->49M(160M) 0.009ms
+[2026-12-14T17:53:44.050+0300][1.264s][6960 ][info][safepoint] Safepoint "G1PauseCleanup", Time since last: 1536400 ns, Reaching safepoint: 22000 ns, At safepoint: 37300 ns, Leaving safepoint: 1200 ns, Total: 60500 ns, Threads: 1 runnable, 13 total
+[2026-12-14T17:53:44.052+0300][1.265s][4304 ][info][gc       ] GC(3) Concurrent Mark Cycle 7.888ms
+[2026-12-14T17:53:44.228+0300][1.441s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_SetEndOfFile in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:44.228+0300][1.441s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_SetEndOfFile in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:44.228+0300][1.441s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_SetEndOfFile in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:44.228+0300][1.441s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_SetEndOfFile in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileKey_init in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileKey_init in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileKey_init in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Found Java_sun_nio_ch_FileKey_init in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_lock0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_lock0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_lock0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_lock0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:44.231+0300][1.445s][11664][info][library  ] Failed to find JNI_OnLoad_lwjgl in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:44.232+0300][1.446s][11664][info][library  ] Loaded library C:\Users\CleanUser\AppData\Local\Temp\lwjgl_CleanUser\3.4.3-snapshot\x64\lwjgl.dll, handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.232+0300][1.446s][11664][info][library  ] Found JNI_OnLoad in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.232+0300][1.446s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_release0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:44.232+0300][1.446s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_release0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:44.232+0300][1.446s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_release0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:44.232+0300][1.446s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_release0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:44.235+0300][1.449s][11664][info][library  ] Failed to find JNI_OnLoad_lwjgl in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:44.243+0300][1.457s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryUtil_ngetPageSize in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.243+0300][1.457s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryUtil_ngetCacheLineSize in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.244+0300][1.458s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryAccessJNI_malloc in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.244+0300][1.458s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryAccessJNI_calloc in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.244+0300][1.458s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryAccessJNI_realloc in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.244+0300][1.458s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryAccessJNI_free in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.244+0300][1.458s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryAccessJNI_aligned_1alloc in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.244+0300][1.458s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryAccessJNI_aligned_1free in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.244+0300][1.458s][11664][info][library  ] Found Java_org_lwjgl_system_MemoryAccessJNI_getPointerSize in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.249+0300][1.463s][11664][info][library  ] Found Java_org_lwjgl_system_jni_JNINativeInterface_nNewDirectByteBuffer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.254+0300][1.467s][11664][info][library  ] Found Java_org_lwjgl_system_windows_WinBase_nGetModuleHandle in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.254+0300][1.468s][11664][info][library  ] Found Java_org_lwjgl_system_windows_WinBase_nLoadLibrary in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.263+0300][1.477s][11664][info][library  ] Found Java_org_lwjgl_system_windows_WinBase_nGetProcAddress in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.330+0300][1.543s][11664][info][library  ] Found Java_org_lwjgl_system_windows_WinBase_nGetModuleFileName in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.333+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1TYPE_1DOUBLE in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.333+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1FIRST_1ABI in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.333+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1WIN64 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.333+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1GNUW64 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.333+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1UNIX64 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1EFI64 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1SYSV in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1STDCALL in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1THISCALL in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1FASTCALL in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1MS_1CDECL in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1PASCAL in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1REGISTER in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1VFP in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1LAST_1ABI in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_FFI_1DEFAULT_1ABI in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.547s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1void in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1uint8 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1sint8 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1uint16 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1sint16 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1uint32 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1sint32 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1uint64 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1sint64 in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1uchar in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1schar in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1ushort in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1sshort in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1uint in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1sint in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1ulong in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1slong in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1float in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1double in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1longdouble in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.334+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1type_1pointer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.335+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_FFICIF_offsets in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.335+0300][1.548s][11664][info][library  ] Found Java_org_lwjgl_system_libffi_LibFFI_nffi_1prep_1cif in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.371+0300][1.585s][11664][info][library  ] Failed to find JNI_OnLoad_lwjgl_stb in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:44.372+0300][1.585s][11664][info][library  ] Loaded library C:\Users\CleanUser\AppData\Local\Temp\lwjgl_CleanUser\3.4.3-snapshot\x64\lwjgl_stb.dll, handle 0x00007ffc6a330000
+[2026-12-14T17:53:44.372+0300][1.586s][11664][info][library  ] Failed to find JNI_OnLoad in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:44.374+0300][1.588s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_LibSTB_setupMalloc in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.374+0300][1.588s][11664][info][library  ] Found Java_org_lwjgl_stb_LibSTB_setupMalloc in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:44.374+0300][1.588s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1failure_1reason in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.374+0300][1.588s][11664][info][library  ] Found Java_org_lwjgl_stb_STBImage_nstbi_1failure_1reason in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:44.411+0300][1.625s][11664][info][library  ] Found Java_org_lwjgl_system_ThreadLocalUtil_getThreadJNIEnv in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.411+0300][1.625s][11664][info][library  ] Found Java_org_lwjgl_system_ThreadLocalUtil_getFunctionMissingAbort in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.411+0300][1.625s][11664][info][library  ] Found Java_org_lwjgl_system_jni_JNINativeInterface_GetVersion in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:44.448+0300][1.661s][11664][info][library  ] Failed to find JNI_OnLoad_lwjgl_vma in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:44.449+0300][1.662s][11664][info][library  ] Loaded library C:\Users\CleanUser\AppData\Local\Temp\lwjgl_CleanUser\3.4.3-snapshot\x64\lwjgl_vma.dll, handle 0x00007ffc76a40000
+[2026-12-14T17:53:44.449+0300][1.662s][11664][info][library  ] Failed to find JNI_OnLoad in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:44.451+0300][1.665s][11664][info][library  ] Found Java_org_lwjgl_util_vma_LibVma_setupMalloc in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:44.562+0300][1.776s][11664][info][library  ] Failed to find JNI_OnLoad_lwjgl_opengl in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:44.563+0300][1.777s][11664][info][library  ] Loaded library C:\Users\CleanUser\AppData\Local\Temp\lwjgl_CleanUser\3.4.3-snapshot\x64\lwjgl_opengl.dll, handle 0x00007ffc748f0000
+[2026-12-14T17:53:44.563+0300][1.777s][11664][info][library  ] Failed to find JNI_OnLoad in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:44.623+0300][1.838s][6960 ][info][gc       ] GC(4) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 153M->40M(184M) 6.673ms
+[2026-12-14T17:53:44.623+0300][1.838s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 566804900 ns, Reaching safepoint: 3600 ns, At safepoint: 6717800 ns, Leaving safepoint: 2400 ns, Total: 6723800 ns, Threads: 0 runnable, 13 total
+[2026-12-14T17:53:44.656+0300][1.871s][6960 ][info][gc       ] GC(5) Pause Young (Mixed) (Metadata GC Threshold) 48M->40M(184M) 7.737ms
+[2026-12-14T17:53:44.658+0300][1.871s][6960 ][info][safepoint] Safepoint "CollectForMetadataAllocation", Time since last: 25112100 ns, Reaching safepoint: 3000 ns, At safepoint: 7795900 ns, Leaving safepoint: 2300 ns, Total: 7801200 ns, Threads: 0 runnable, 13 total
+[2026-12-14T17:53:44.673+0300][1.887s][6960 ][info][gc       ] GC(6) Pause Young (Concurrent Start) (Metadata GC Threshold) 42M->40M(184M) 1.889ms
+[2026-12-14T17:53:44.673+0300][1.887s][4304 ][info][gc       ] GC(7) Concurrent Mark Cycle
+[2026-12-14T17:53:44.673+0300][1.887s][6960 ][info][safepoint] Safepoint "CollectForMetadataAllocation", Time since last: 14598100 ns, Reaching safepoint: 2400 ns, At safepoint: 1939800 ns, Leaving safepoint: 1400 ns, Total: 1943600 ns, Threads: 0 runnable, 13 total
+[2026-12-14T17:53:44.684+0300][1.898s][6960 ][info][codecache] Allocation rate: 2610.238 KB/s, time to aggressive unloading: 13.474 s, cold timeout: 3.368 s, cold gc count: 5, used: 8.855 MB (18.448%), last used: 7.235 MB (15.073%), gc interval: 0.636 s
+[2026-12-14T17:53:44.684+0300][1.898s][6960 ][info][gc       ] GC(7) Pause Remark 42M->42M(160M) 1.470ms
+[2026-12-14T17:53:44.684+0300][1.898s][6960 ][info][safepoint] Safepoint "G1PauseRemark", Time since last: 9545400 ns, Reaching safepoint: 2100 ns, At safepoint: 1481500 ns, Leaving safepoint: 1700 ns, Total: 1485300 ns, Threads: 1 runnable, 13 total
+[2026-12-14T17:53:44.689+0300][1.903s][6960 ][info][gc       ] GC(7) Pause Cleanup 42M->42M(160M) 0.011ms
+[2026-12-14T17:53:44.689+0300][1.903s][6960 ][info][safepoint] Safepoint "G1PauseCleanup", Time since last: 4408800 ns, Reaching safepoint: 12200 ns, At safepoint: 44400 ns, Leaving safepoint: 1500 ns, Total: 58100 ns, Threads: 1 runnable, 13 total
+[2026-12-14T17:53:44.689+0300][1.903s][4304 ][info][gc       ] GC(7) Concurrent Mark Cycle 15.663ms
+[2026-12-14T17:53:45.065+0300][2.279s][11664][info][os,thread] Thread "Unknown thread" started (tid: 2024, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:45.065+0300][2.279s][2024 ][info][os,thread] Thread is alive (tid: 2024, stacksize: 1024k).
+[2026-12-14T17:53:45.078+0300][2.292s][11664][info][library  ] Failed to find Java_sun_management_MemoryImpl_getMemoryUsage0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:45.078+0300][2.292s][11664][info][library  ] Failed to find Java_sun_management_MemoryImpl_getMemoryUsage0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:45.078+0300][2.292s][11664][info][library  ] Found Java_sun_management_MemoryImpl_getMemoryUsage0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:45.096+0300][2.310s][6960 ][info][gc       ] GC(8) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 152M->64M(180M) 11.600ms
+[2026-12-14T17:53:45.096+0300][2.310s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 395753800 ns, Reaching safepoint: 13400 ns, At safepoint: 11644900 ns, Leaving safepoint: 4200 ns, Total: 11662500 ns, Threads: 1 runnable, 14 total
+[2026-12-14T17:53:45.110+0300][2.324s][11664][info][library  ] Failed to find JNI_OnLoad_jna9853865236122150623 in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:45.139+0300][2.353s][11664][info][library  ] Loaded library C:\Users\CleanUser\AppData\Local\Temp\jna-729409940\jna9853865236122150623.dll, handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.139+0300][2.353s][11664][info][library  ] Found JNI_OnLoad in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getNativeVersion in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getNativeVersion in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getNativeVersion in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Found Java_com_sun_jna_Native_getNativeVersion in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_sizeof in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_sizeof in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_sizeof in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Found Java_com_sun_jna_Native_sizeof in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_initIDs in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_initIDs in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_initIDs in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.140+0300][2.354s][11664][info][library  ] Found Java_com_sun_jna_Native_initIDs in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.156+0300][2.370s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_malloc in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.156+0300][2.370s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_malloc in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.156+0300][2.370s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_malloc in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.156+0300][2.370s][11664][info][library  ] Found Java_com_sun_jna_Native_malloc in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.157+0300][2.371s][11664][info][os,thread] Thread "Unknown thread" started (tid: 26096, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:45.157+0300][2.371s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setMemory in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.157+0300][2.371s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setMemory in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.157+0300][2.371s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setMemory in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.157+0300][2.371s][11664][info][library  ] Found Java_com_sun_jna_Native_setMemory in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.157+0300][2.371s][26096][info][os,thread] Thread is alive (tid: 26096, stacksize: 1024k).
+[2026-12-14T17:53:45.162+0300][2.376s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_open in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.162+0300][2.376s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_open in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.162+0300][2.376s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_open in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.162+0300][2.376s][11664][info][library  ] Found Java_com_sun_jna_Native_open in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.164+0300][2.378s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_findSymbol in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.164+0300][2.378s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_findSymbol in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.164+0300][2.378s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_findSymbol in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.164+0300][2.378s][11664][info][library  ] Found Java_com_sun_jna_Native_findSymbol in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.181+0300][2.395s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeLong in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.181+0300][2.395s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeLong in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.181+0300][2.395s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeLong in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.181+0300][2.395s][11664][info][library  ] Found Java_com_sun_jna_Native_invokeLong in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setInt in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setInt in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setInt in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Found Java_com_sun_jna_Native_setInt in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3CII in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3CII in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3CII in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Found Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3CII in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setShort in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setShort in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setShort in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Found Java_com_sun_jna_Native_setShort in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setByte in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setByte in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setByte in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Found Java_com_sun_jna_Native_setByte in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeInt in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeInt in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeInt in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.182+0300][2.396s][11664][info][library  ] Found Java_com_sun_jna_Native_invokeInt in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getInt in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getInt in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getInt in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Found Java_com_sun_jna_Native_getInt in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3CII in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3CII in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3CII in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.183+0300][2.396s][11664][info][library  ] Found Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3CII in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.183+0300][2.397s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getShort in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.183+0300][2.397s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getShort in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.183+0300][2.397s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getShort in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.183+0300][2.397s][11664][info][library  ] Found Java_com_sun_jna_Native_getShort in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.183+0300][2.397s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getByte in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.183+0300][2.397s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getByte in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.183+0300][2.397s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getByte in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.183+0300][2.397s][11664][info][library  ] Found Java_com_sun_jna_Native_getByte in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.188+0300][2.402s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getLastError in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.188+0300][2.402s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getLastError in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.188+0300][2.402s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getLastError in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.188+0300][2.402s][11664][info][library  ] Found Java_com_sun_jna_Native_getLastError in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.190+0300][2.404s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.190+0300][2.404s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.190+0300][2.404s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.190+0300][2.404s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.190+0300][2.404s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:45.190+0300][2.404s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3BII in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.190+0300][2.404s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3BII in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.191+0300][2.404s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3BII in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Found Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3BII in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getLong in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getLong in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getLong in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Found Java_com_sun_jna_Native_getLong in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3SII in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3SII in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3SII in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.191+0300][2.405s][11664][info][library  ] Found Java_com_sun_jna_Native_read__Lcom_sun_jna_Pointer_2JJ_3SII in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3BII in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3BII in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3BII in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.213+0300][2.427s][11664][info][library  ] Found Java_com_sun_jna_Native_write__Lcom_sun_jna_Pointer_2JJ_3BII in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.214+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setPointer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.214+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setPointer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.214+0300][2.427s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setPointer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.214+0300][2.427s][11664][info][library  ] Found Java_com_sun_jna_Native_setPointer in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.216+0300][2.429s][11664][info][library  ] Failed to find Java_com_sun_jna_Native__1getPointer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.216+0300][2.429s][11664][info][library  ] Failed to find Java_com_sun_jna_Native__1getPointer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.216+0300][2.429s][11664][info][library  ] Failed to find Java_com_sun_jna_Native__1getPointer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.216+0300][2.429s][11664][info][library  ] Found Java_com_sun_jna_Native__1getPointer in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.221+0300][2.435s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setWideString in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.221+0300][2.435s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setWideString in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.221+0300][2.435s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setWideString in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.221+0300][2.435s][11664][info][library  ] Found Java_com_sun_jna_Native_setWideString in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.221+0300][2.435s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokePointer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.221+0300][2.435s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokePointer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.221+0300][2.435s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokePointer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.221+0300][2.435s][11664][info][library  ] Found Java_com_sun_jna_Native_invokePointer in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.241+0300][2.455s][6960 ][info][gc       ] GC(9) Pause Young (Mixed) (G1 Evacuation Pause) 144M->80M(332M) 18.560ms
+[2026-12-14T17:53:45.241+0300][2.455s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 125786800 ns, Reaching safepoint: 3000 ns, At safepoint: 18607700 ns, Leaving safepoint: 6400 ns, Total: 18617100 ns, Threads: 0 runnable, 15 total
+[2026-12-14T17:53:45.241+0300][2.455s][26096][info][library  ] Failed to find Java_com_sun_jna_Native_free in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.241+0300][2.455s][26096][info][library  ] Failed to find Java_com_sun_jna_Native_free in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.241+0300][2.455s][26096][info][library  ] Failed to find Java_com_sun_jna_Native_free in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.241+0300][2.455s][26096][info][library  ] Found Java_com_sun_jna_Native_free in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.241+0300][2.455s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeVoid in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.241+0300][2.455s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeVoid in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.241+0300][2.455s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_invokeVoid in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.241+0300][2.455s][11664][info][library  ] Found Java_com_sun_jna_Native_invokeVoid in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.254+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setLong in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.254+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setLong in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.254+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setLong in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.254+0300][2.468s][11664][info][library  ] Found Java_com_sun_jna_Native_setLong in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.254+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setFloat in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.255+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setFloat in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.255+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setFloat in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.255+0300][2.468s][11664][info][library  ] Found Java_com_sun_jna_Native_setFloat in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.255+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setDouble in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.255+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setDouble in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.255+0300][2.468s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_setDouble in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.255+0300][2.468s][11664][info][library  ] Found Java_com_sun_jna_Native_setDouble in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.258+0300][2.472s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getFloat in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.258+0300][2.472s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getFloat in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.258+0300][2.472s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getFloat in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.258+0300][2.472s][11664][info][library  ] Found Java_com_sun_jna_Native_getFloat in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.258+0300][2.472s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getDouble in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.258+0300][2.472s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getDouble in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.258+0300][2.472s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getDouble in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.258+0300][2.472s][11664][info][library  ] Found Java_com_sun_jna_Native_getDouble in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.282+0300][2.496s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getWideString in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:45.283+0300][2.496s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getWideString in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:45.283+0300][2.496s][11664][info][library  ] Failed to find Java_com_sun_jna_Native_getWideString in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:45.283+0300][2.496s][11664][info][library  ] Found Java_com_sun_jna_Native_getWideString in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:45.345+0300][2.559s][2024 ][info][os,thread] JavaThread exiting (name: "Datafixer Bootstrap #0", tid: 2024).
+[2026-12-14T17:53:45.345+0300][2.559s][2024 ][info][os,thread] Thread finished (tid: 2024).
+[2026-12-14T17:53:45.530+0300][2.744s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetDiskFreeSpaceEx0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:45.530+0300][2.744s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetDiskFreeSpaceEx0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:45.530+0300][2.744s][11664][info][library  ] Failed to find Java_sun_nio_fs_WindowsNativeDispatcher_GetDiskFreeSpaceEx0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:45.530+0300][2.744s][11664][info][library  ] Found Java_sun_nio_fs_WindowsNativeDispatcher_GetDiskFreeSpaceEx0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:45.698+0300][2.911s][11664][info][library  ] Failed to find Java_sun_management_VMManagementImpl_getVmArguments0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:45.698+0300][2.911s][11664][info][library  ] Failed to find Java_sun_management_VMManagementImpl_getVmArguments0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:45.698+0300][2.911s][11664][info][library  ] Found Java_sun_management_VMManagementImpl_getVmArguments0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:46.066+0300][3.280s][6960 ][info][gc       ] GC(10) Pause Young (Normal) (G1 Evacuation Pause) 264M->95M(332M) 9.207ms
+[2026-12-14T17:53:46.066+0300][3.280s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 815854700 ns, Reaching safepoint: 2400 ns, At safepoint: 9257400 ns, Leaving safepoint: 3700 ns, Total: 9263500 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:46.310+0300][3.524s][6960 ][info][gc       ] GC(11) Pause Young (Concurrent Start) (Metadata GC Threshold) 171M->97M(332M) 10.978ms
+[2026-12-14T17:53:46.310+0300][3.524s][6960 ][info][safepoint] Safepoint "CollectForMetadataAllocation", Time since last: 232937600 ns, Reaching safepoint: 2500 ns, At safepoint: 11035400 ns, Leaving safepoint: 4300 ns, Total: 11042200 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:46.310+0300][3.524s][4304 ][info][gc       ] GC(12) Concurrent Mark Cycle
+[2026-12-14T17:53:46.323+0300][3.536s][6960 ][info][safepoint] Safepoint "CollectForMetadataAllocation", Time since last: 12582600 ns, Reaching safepoint: 18400 ns, At safepoint: 9000 ns, Leaving safepoint: 3800 ns, Total: 31200 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:46.333+0300][3.547s][6960 ][info][codecache] Allocation rate: 2236.191 KB/s, time to aggressive unloading: 14.354 s, cold timeout: 3.589 s, cold gc count: 3, used: 11.853 MB (24.695%), last used: 8.855 MB (18.448%), gc interval: 1.142 s
+[2026-12-14T17:53:46.333+0300][3.547s][6960 ][info][gc       ] GC(12) Pause Remark 99M->99M(332M) 2.011ms
+[2026-12-14T17:53:46.333+0300][3.547s][6960 ][info][safepoint] Safepoint "G1PauseRemark", Time since last: 8709700 ns, Reaching safepoint: 2800 ns, At safepoint: 2029400 ns, Leaving safepoint: 3200 ns, Total: 2035400 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:46.345+0300][3.559s][6960 ][info][gc       ] GC(12) Pause Cleanup 101M->101M(332M) 0.015ms
+[2026-12-14T17:53:46.345+0300][3.559s][6960 ][info][safepoint] Safepoint "G1PauseCleanup", Time since last: 11672900 ns, Reaching safepoint: 3200 ns, At safepoint: 56200 ns, Leaving safepoint: 3200 ns, Total: 62600 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:46.346+0300][3.559s][4304 ][info][gc       ] GC(12) Concurrent Mark Cycle 35.641ms
+[2026-12-14T17:53:46.787+0300][4.000s][6960 ][info][gc       ] GC(13) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 273M->109M(332M) 12.346ms
+[2026-12-14T17:53:46.787+0300][4.000s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 428792500 ns, Reaching safepoint: 2800 ns, At safepoint: 12414400 ns, Leaving safepoint: 3500 ns, Total: 12420700 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:47.190+0300][4.404s][6960 ][info][gc       ] GC(14) Pause Young (Mixed) (G1 Evacuation Pause) 289M->115M(332M) 14.887ms
+[2026-12-14T17:53:47.190+0300][4.404s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 388876100 ns, Reaching safepoint: 2900 ns, At safepoint: 14936400 ns, Leaving safepoint: 3600 ns, Total: 14942900 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:47.734+0300][4.948s][6960 ][info][gc       ] GC(15) Pause Young (Normal) (G1 Evacuation Pause) 287M->120M(512M) 11.071ms
+[2026-12-14T17:53:47.734+0300][4.948s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 532944900 ns, Reaching safepoint: 2200 ns, At safepoint: 11120300 ns, Leaving safepoint: 5300 ns, Total: 11127800 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:48.528+0300][5.742s][6960 ][info][gc       ] GC(16) Pause Young (Normal) (G1 Evacuation Pause) 408M->130M(512M) 9.406ms
+[2026-12-14T17:53:48.528+0300][5.743s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 785107900 ns, Reaching safepoint: 2900 ns, At safepoint: 9445500 ns, Leaving safepoint: 4000 ns, Total: 9452400 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:48.803+0300][6.017s][6960 ][info][gc       ] GC(17) Pause Young (Concurrent Start) (Metadata GC Threshold) 218M->132M(512M) 12.739ms
+[2026-12-14T17:53:48.803+0300][6.017s][4304 ][info][gc       ] GC(18) Concurrent Mark Cycle
+[2026-12-14T17:53:48.803+0300][6.017s][6960 ][info][safepoint] Safepoint "CollectForMetadataAllocation", Time since last: 261478500 ns, Reaching safepoint: 2600 ns, At safepoint: 12809100 ns, Leaving safepoint: 4900 ns, Total: 12816600 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:48.815+0300][6.028s][6960 ][info][safepoint] Safepoint "CollectForMetadataAllocation", Time since last: 11581200 ns, Reaching safepoint: 22800 ns, At safepoint: 9200 ns, Leaving safepoint: 4500 ns, Total: 36500 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:48.837+0300][6.051s][6960 ][info][safepoint] Safepoint "CollectForMetadataAllocation", Time since last: 22065800 ns, Reaching safepoint: 34900 ns, At safepoint: 9800 ns, Leaving safepoint: 4700 ns, Total: 49400 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:48.848+0300][6.063s][6960 ][info][codecache] Allocation rate: 1718.596 KB/s, time to aggressive unloading: 17.677 s, cold timeout: 4.419 s, cold gc count: 2, used: 13.532 MB (28.193%), last used: 11.853 MB (24.695%), gc interval: 1.600 s
+[2026-12-14T17:53:48.848+0300][6.063s][6960 ][info][gc       ] GC(18) Pause Remark 142M->142M(456M) 2.141ms
+[2026-12-14T17:53:48.848+0300][6.063s][6960 ][info][safepoint] Safepoint "G1PauseRemark", Time since last: 10261100 ns, Reaching safepoint: 19500 ns, At safepoint: 2155400 ns, Leaving safepoint: 2900 ns, Total: 2177800 ns, Threads: 1 runnable, 14 total
+[2026-12-14T17:53:48.865+0300][6.080s][6960 ][info][gc       ] GC(18) Pause Cleanup 148M->148M(456M) 0.012ms
+[2026-12-14T17:53:48.865+0300][6.080s][6960 ][info][safepoint] Safepoint "G1PauseCleanup", Time since last: 16687800 ns, Reaching safepoint: 2000 ns, At safepoint: 44700 ns, Leaving safepoint: 1900 ns, Total: 48600 ns, Threads: 0 runnable, 14 total
+[2026-12-14T17:53:48.866+0300][6.080s][4304 ][info][gc       ] GC(18) Concurrent Mark Cycle 63.463ms
+[2026-12-14T17:53:49.231+0300][6.445s][11664][info][os,thread] Thread "Unknown thread" started (tid: 7216, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:49.232+0300][6.446s][7216 ][info][os,thread] Thread is alive (tid: 7216, stacksize: 1024k).
+[2026-12-14T17:53:49.367+0300][6.581s][11664][info][os,thread] Thread "Unknown thread" started (tid: 27652, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:49.368+0300][6.581s][27652][info][os,thread] Thread is alive (tid: 27652, stacksize: 1024k).
+[2026-12-14T17:53:49.382+0300][6.596s][11664][info][os,thread] Thread "Unknown thread" started (tid: 10812, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:49.383+0300][6.596s][10812][info][os,thread] Thread is alive (tid: 10812, stacksize: 1024k).
+[2026-12-14T17:53:49.384+0300][6.597s][11664][info][os,thread] Thread "Unknown thread" started (tid: 13296, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:49.384+0300][6.597s][13296][info][os,thread] Thread is alive (tid: 13296, stacksize: 1024k).
+[2026-12-14T17:53:49.417+0300][6.632s][27652][info][library  ] Failed to find JNI_OnLoad_sunmscapi in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:49.418+0300][6.633s][27652][info][library  ] Loaded library C:\Users\CleanUser\.jdks\openjdk-25.0.2\bin\sunmscapi.dll, handle 0x00007ffcb1870000
+[2026-12-14T17:53:49.418+0300][6.633s][27652][info][library  ] Failed to find JNI_OnLoad in library with handle 0x00007ffcb1870000
+[2026-12-14T17:53:49.431+0300][6.644s][27652][info][library  ] Failed to find JNI_OnLoad_extnet in library with handle 0x00007ff79d4a0000
+[2026-12-14T17:53:49.432+0300][6.645s][27652][info][library  ] Loaded library C:\Users\CleanUser\.jdks\openjdk-25.0.2\bin\extnet.dll, handle 0x00007ffcb1e00000
+[2026-12-14T17:53:49.432+0300][6.645s][27652][info][library  ] Failed to find JNI_OnLoad in library with handle 0x00007ffcb1e00000
+[2026-12-14T17:53:49.432+0300][6.645s][27652][info][library  ] Failed to find Java_jdk_net_WindowsSocketOptions_keepAliveOptionsSupported0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.432+0300][6.645s][27652][info][library  ] Failed to find Java_jdk_net_WindowsSocketOptions_keepAliveOptionsSupported0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.432+0300][6.645s][27652][info][library  ] Failed to find Java_jdk_net_WindowsSocketOptions_keepAliveOptionsSupported0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.432+0300][6.645s][27652][info][library  ] Failed to find Java_jdk_net_WindowsSocketOptions_keepAliveOptionsSupported0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.432+0300][6.645s][27652][info][library  ] Found Java_jdk_net_WindowsSocketOptions_keepAliveOptionsSupported0 in library with handle 0x00007ffcb1e00000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_initIDs in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_initIDs in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_initIDs in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_initIDs in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollinValue in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollinValue in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollinValue in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_pollinValue in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_polloutValue in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_polloutValue in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_polloutValue in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_polloutValue in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollerrValue in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollerrValue in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollerrValue in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_pollerrValue in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollhupValue in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollhupValue in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollhupValue in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_pollhupValue in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollnvalValue in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollnvalValue in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.432+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollnvalValue in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_pollnvalValue in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollconnValue in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollconnValue in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollconnValue in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_pollconnValue in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isExclusiveBindAvailable in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isExclusiveBindAvailable in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isExclusiveBindAvailable in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_isExclusiveBindAvailable in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isIPv6Available0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isIPv6Available0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isIPv6Available0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_isIPv6Available0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isReusePortAvailable0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isReusePortAvailable0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_isReusePortAvailable0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_isReusePortAvailable0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_socket0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_socket0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_socket0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_Net_socket0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_setfdVal in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_setfdVal in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_setfdVal in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.433+0300][6.646s][27652][info][library  ] Found Java_sun_nio_ch_IOUtil_setfdVal in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_configureBlocking in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_configureBlocking in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_IOUtil_configureBlocking in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Found Java_sun_nio_ch_IOUtil_configureBlocking in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_connect0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_connect0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_connect0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Found Java_sun_nio_ch_Net_connect0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollConnect in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollConnect in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_pollConnect in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.434+0300][6.647s][27652][info][library  ] Found Java_sun_nio_ch_Net_pollConnect in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.434+0300][6.648s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_poll in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.434+0300][6.648s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_poll in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.434+0300][6.648s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_poll in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.434+0300][6.648s][27652][info][library  ] Found Java_sun_nio_ch_Net_poll in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.475+0300][6.688s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_localInetAddress in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.475+0300][6.688s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_localInetAddress in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.475+0300][6.688s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_localInetAddress in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.475+0300][6.688s][27652][info][library  ] Found Java_sun_nio_ch_Net_localInetAddress in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.475+0300][6.688s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_localPort in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.475+0300][6.688s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_localPort in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.475+0300][6.688s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_localPort in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.475+0300][6.688s][27652][info][library  ] Found Java_sun_nio_ch_Net_localPort in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.479+0300][6.693s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_setIntOption0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.479+0300][6.693s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_setIntOption0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.479+0300][6.693s][27652][info][library  ] Failed to find Java_sun_nio_ch_Net_setIntOption0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.479+0300][6.693s][27652][info][library  ] Found Java_sun_nio_ch_Net_setIntOption0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.520+0300][6.733s][11664][info][library  ] Failed to find Java_sun_management_MemoryImpl_getMemoryManagers0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.520+0300][6.734s][11664][info][library  ] Failed to find Java_sun_management_MemoryImpl_getMemoryManagers0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.520+0300][6.734s][11664][info][library  ] Found Java_sun_management_MemoryImpl_getMemoryManagers0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.548+0300][6.762s][27652][info][library  ] Failed to find Java_sun_nio_ch_SocketDispatcher_write0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.548+0300][6.762s][27652][info][library  ] Failed to find Java_sun_nio_ch_SocketDispatcher_write0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.548+0300][6.762s][27652][info][library  ] Failed to find Java_sun_nio_ch_SocketDispatcher_write0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.548+0300][6.762s][27652][info][library  ] Found Java_sun_nio_ch_SocketDispatcher_write0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.548+0300][6.762s][27652][info][library  ] Failed to find Java_sun_nio_ch_SocketDispatcher_read0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.548+0300][6.762s][27652][info][library  ] Failed to find Java_sun_nio_ch_SocketDispatcher_read0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.548+0300][6.762s][27652][info][library  ] Failed to find Java_sun_nio_ch_SocketDispatcher_read0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.548+0300][6.762s][27652][info][library  ] Found Java_sun_nio_ch_SocketDispatcher_read0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.589+0300][6.803s][6960 ][info][gc       ] GC(19) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 388M->155M(456M) 14.475ms
+[2026-12-14T17:53:49.589+0300][6.803s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 708690400 ns, Reaching safepoint: 3400 ns, At safepoint: 14521500 ns, Leaving safepoint: 2500 ns, Total: 14527400 ns, Threads: 0 runnable, 18 total
+[2026-12-14T17:53:49.629+0300][6.843s][27652][info][os,thread] Thread "Unknown thread" started (tid: 34864, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:49.630+0300][6.843s][34864][info][os,thread] Thread is alive (tid: 34864, stacksize: 1024k).
+[2026-12-14T17:53:49.630+0300][6.843s][34864][info][os,thread] JavaThread exiting (name: "HandshakeCompletedNotify-Thread", tid: 34864).
+[2026-12-14T17:53:49.630+0300][6.843s][34864][info][os,thread] Thread finished (tid: 34864).
+[2026-12-14T17:53:49.769+0300][6.983s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_write0 in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:49.769+0300][6.983s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_write0 in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:49.769+0300][6.983s][11664][info][library  ] Failed to find Java_sun_nio_ch_FileDispatcherImpl_write0 in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:49.769+0300][6.983s][11664][info][library  ] Found Java_sun_nio_ch_FileDispatcherImpl_write0 in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:49.894+0300][7.108s][27652][info][os,thread] Thread "Unknown thread" started (tid: 18300, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:49.895+0300][7.108s][18300][info][os,thread] Thread is alive (tid: 18300, stacksize: 1024k).
+[2026-12-14T17:53:50.041+0300][7.255s][13296][info][os,thread] Thread "Unknown thread" started (tid: 32884, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.041+0300][7.255s][32884][info][os,thread] Thread is alive (tid: 32884, stacksize: 1024k).
+[2026-12-14T17:53:50.041+0300][7.255s][32884][info][os,thread] JavaThread exiting (name: "HandshakeCompletedNotify-Thread", tid: 32884).
+[2026-12-14T17:53:50.041+0300][7.255s][32884][info][os,thread] Thread finished (tid: 32884).
+[2026-12-14T17:53:50.042+0300][7.256s][27652][info][os,thread] Thread "Unknown thread" started (tid: 15812, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.042+0300][7.256s][15812][info][os,thread] Thread is alive (tid: 15812, stacksize: 1024k).
+[2026-12-14T17:53:50.042+0300][7.256s][15812][info][os,thread] JavaThread exiting (name: "HandshakeCompletedNotify-Thread", tid: 15812).
+[2026-12-14T17:53:50.042+0300][7.256s][15812][info][os,thread] Thread finished (tid: 15812).
+[2026-12-14T17:53:50.045+0300][7.259s][10812][info][os,thread] Thread "Unknown thread" started (tid: 32472, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.046+0300][7.260s][32472][info][os,thread] Thread is alive (tid: 32472, stacksize: 1024k).
+[2026-12-14T17:53:50.046+0300][7.260s][32472][info][os,thread] JavaThread exiting (name: "HandshakeCompletedNotify-Thread", tid: 32472).
+[2026-12-14T17:53:50.046+0300][7.260s][32472][info][os,thread] Thread finished (tid: 32472).
+[2026-12-14T17:53:50.140+0300][7.354s][11664][info][library  ] Failed to find Java_org_lwjgl_system_ThreadLocalUtil_setupEnvData in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.140+0300][7.354s][11664][info][library  ] Found Java_org_lwjgl_system_ThreadLocalUtil_setupEnvData in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.147+0300][7.361s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetFloatv in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.147+0300][7.361s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetFloatv in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.147+0300][7.361s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetFloatv in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.147+0300][7.361s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetFloatv in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.147+0300][7.361s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetFloatv in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.147+0300][7.361s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetFloatv__IJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.147+0300][7.361s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetFloatv__IJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.147+0300][7.361s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_nglGetFloatv__IJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.150+0300][7.364s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetString in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.150+0300][7.364s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetString in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.150+0300][7.364s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_nglGetString in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.152+0300][7.366s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glEnable in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.152+0300][7.366s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glEnable in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.152+0300][7.366s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glEnable in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.158+0300][7.371s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.158+0300][7.371s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.158+0300][7.371s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.158+0300][7.371s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.158+0300][7.371s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.158+0300][7.371s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV__IIII_3IZJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.158+0300][7.371s][11664][info][library  ] Found Java_org_lwjgl_system_JNI_callPV__IIII_3IZJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.161+0300][7.375s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_nglDebugMessageCallback in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.161+0300][7.375s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_nglDebugMessageCallback in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.161+0300][7.375s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL43C_nglDebugMessageCallback in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.170+0300][7.384s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glClipControl in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.170+0300][7.384s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glClipControl in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.170+0300][7.384s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_glClipControl in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.171+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetIntegerv in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.171+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetIntegerv in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.171+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetIntegerv in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.171+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetIntegerv in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.171+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetIntegerv in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.171+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetIntegerv__IJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.171+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetIntegerv__IJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.171+0300][7.385s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_nglGetIntegerv__IJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.172+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexImage2D in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.172+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexImage2D in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.172+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexImage2D in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.172+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexImage2D in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.172+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexImage2D in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.172+0300][7.385s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexImage2D__IIIIIIIIJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexImage2D__IIIIIIIIJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_nglTexImage2D__IIIIIIIIJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetTexLevelParameteriv in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetTexLevelParameteriv in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetTexLevelParameteriv in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetTexLevelParameteriv in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetTexLevelParameteriv in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetTexLevelParameteriv__IIIJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGetTexLevelParameteriv__IIIJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.172+0300][7.386s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_nglGetTexLevelParameteriv__IIIJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.181+0300][7.396s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateFramebuffers in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.181+0300][7.396s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateFramebuffers in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.181+0300][7.396s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateFramebuffers in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.181+0300][7.396s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateFramebuffers in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.181+0300][7.396s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateFramebuffers in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.181+0300][7.396s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateFramebuffers__IJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.181+0300][7.396s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateFramebuffers__IJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.181+0300][7.396s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_nglCreateFramebuffers__IJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glGetError in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glGetError in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glGetError in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateBuffers in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateBuffers in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateBuffers in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateBuffers in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateBuffers in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateBuffers__IJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglCreateBuffers__IJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.197+0300][7.411s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_nglCreateBuffers__IJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.198+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferData in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.198+0300][7.411s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferData in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.198+0300][7.412s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferData in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.198+0300][7.412s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferData in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.198+0300][7.412s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferData in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.198+0300][7.412s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferData__IJJI in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.198+0300][7.412s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferData__IJJI in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.198+0300][7.412s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_nglNamedBufferData__IJJI in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.199+0300][7.413s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_nglGenSamplers in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.199+0300][7.413s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_nglGenSamplers in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.199+0300][7.413s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_nglGenSamplers in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.200+0300][7.413s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_nglGenSamplers in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.200+0300][7.413s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_nglGenSamplers in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.200+0300][7.413s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_nglGenSamplers__IJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.200+0300][7.413s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_nglGenSamplers__IJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.200+0300][7.413s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL33C_nglGenSamplers__IJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.202+0300][7.416s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_glSamplerParameteri in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.202+0300][7.417s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_glSamplerParameteri in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.202+0300][7.417s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL33C_glSamplerParameteri in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.203+0300][7.417s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_glSamplerParameterf in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.203+0300][7.417s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_glSamplerParameterf in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.203+0300][7.417s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL33C_glSamplerParameterf in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.214+0300][7.428s][13296][info][library  ] Failed to find Java_sun_net_www_protocol_http_ntlm_NTLMAuthentication_isTrustedSiteAvailable in library with handle 0x00007ffcb2630000
+[2026-12-14T17:53:50.214+0300][7.428s][13296][info][library  ] Failed to find Java_sun_net_www_protocol_http_ntlm_NTLMAuthentication_isTrustedSiteAvailable in library with handle 0x00007ffc78fe0000
+[2026-12-14T17:53:50.214+0300][7.428s][13296][info][library  ] Failed to find Java_sun_net_www_protocol_http_ntlm_NTLMAuthentication_isTrustedSiteAvailable in library with handle 0x00007ffcb3e90000
+[2026-12-14T17:53:50.214+0300][7.428s][13296][info][library  ] Failed to find Java_sun_net_www_protocol_http_ntlm_NTLMAuthentication_isTrustedSiteAvailable in library with handle 0x00007ffc77020000
+[2026-12-14T17:53:50.214+0300][7.428s][13296][info][library  ] Failed to find Java_sun_net_www_protocol_http_ntlm_NTLMAuthentication_isTrustedSiteAvailable in library with handle 0x00007ffcb1e00000
+[2026-12-14T17:53:50.214+0300][7.428s][13296][info][library  ] Failed to find Java_sun_net_www_protocol_http_ntlm_NTLMAuthentication_isTrustedSiteAvailable in library with handle 0x00007ffcb5ae0000
+[2026-12-14T17:53:50.214+0300][7.428s][13296][info][library  ] Found Java_sun_net_www_protocol_http_ntlm_NTLMAuthentication_isTrustedSiteAvailable in library with handle 0x00007ffc78fc0000
+[2026-12-14T17:53:50.263+0300][7.476s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.263+0300][7.476s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.263+0300][7.476s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.263+0300][7.476s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.263+0300][7.476s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.263+0300][7.476s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory__JIJJJI in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.263+0300][7.476s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory__JIJJJI in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.263+0300][7.476s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory__JIJJJI in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.263+0300][7.477s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory__JIJJJI in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.263+0300][7.477s][11664][info][library  ] Found Java_org_lwjgl_stb_STBImage_nstbi_1load_1from_1memory__JIJJJI in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.269+0300][7.483s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1image_1free in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.269+0300][7.483s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1image_1free in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.269+0300][7.483s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1image_1free in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.269+0300][7.483s][11664][info][library  ] Failed to find Java_org_lwjgl_stb_STBImage_nstbi_1image_1free in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.269+0300][7.483s][11664][info][library  ] Found Java_org_lwjgl_stb_STBImage_nstbi_1image_1free in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.321+0300][7.535s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGenTextures in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.321+0300][7.535s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGenTextures in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.321+0300][7.535s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGenTextures in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.321+0300][7.535s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGenTextures in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.321+0300][7.535s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGenTextures in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.321+0300][7.535s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGenTextures__IJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.321+0300][7.535s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglGenTextures__IJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.321+0300][7.535s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_nglGenTextures__IJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.321+0300][7.536s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glBindTexture in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.321+0300][7.536s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glBindTexture in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.321+0300][7.536s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glBindTexture in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.321+0300][7.536s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glTexParameteri in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.321+0300][7.536s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glTexParameteri in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.321+0300][7.536s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glTexParameteri in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glPixelStorei in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glPixelStorei in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glPixelStorei in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexSubImage2D in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexSubImage2D in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexSubImage2D in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexSubImage2D in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexSubImage2D in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexSubImage2D__IIIIIIIIJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_nglTexSubImage2D__IIIIIIIIJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.322+0300][7.537s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_nglTexSubImage2D__IIIIIIIIJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.338+0300][7.552s][11664][info][os,thread] Thread "Unknown thread" started (tid: 34084, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.338+0300][7.552s][34084][info][os,thread] Thread is alive (tid: 34084, stacksize: 1024k).
+[2026-12-14T17:53:50.350+0300][7.564s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_invokePZ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.350+0300][7.564s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_invokePZ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.350+0300][7.564s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_invokePZ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.350+0300][7.564s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_invokePZ in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.350+0300][7.564s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_invokePZ in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.350+0300][7.564s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_invokePZ__I_3IZJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.350+0300][7.564s][11664][info][library  ] Found Java_org_lwjgl_system_JNI_invokePZ__I_3IZJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glClearColor in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glClearColor in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glClearColor in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glNamedFramebufferTexture in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glNamedFramebufferTexture in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_glNamedFramebufferTexture in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glBindFramebuffer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glBindFramebuffer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL30C_glBindFramebuffer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glClear in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glClear in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glClear in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glFramebufferTexture2D in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glFramebufferTexture2D in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.591+0300][7.805s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL30C_glFramebufferTexture2D in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.609+0300][7.824s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferSubData in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.609+0300][7.824s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferSubData in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.609+0300][7.824s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferSubData in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.610+0300][7.824s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferSubData in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.610+0300][7.824s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferSubData in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.610+0300][7.824s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferSubData__IJJJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.610+0300][7.824s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglNamedBufferSubData__IJJJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.610+0300][7.824s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_nglNamedBufferSubData__IJJJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.730+0300][7.944s][11664][info][os,thread] Thread "Unknown thread" started (tid: 7556, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.730+0300][7.944s][7556 ][info][os,thread] Thread is alive (tid: 7556, stacksize: 1024k).
+[2026-12-14T17:53:50.791+0300][8.005s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glCreateShader in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.791+0300][8.005s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glCreateShader in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.791+0300][8.005s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glCreateShader in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.791+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglShaderSource in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.791+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglShaderSource in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.791+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglShaderSource in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.791+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglShaderSource in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.791+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglShaderSource in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.791+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglShaderSource__IIJJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglShaderSource__IIJJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_nglShaderSource__IIJJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glCompileShader in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glCompileShader in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glCompileShader in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetShaderiv in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetShaderiv in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetShaderiv in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetShaderiv in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetShaderiv in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetShaderiv__IIJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetShaderiv__IIJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.792+0300][8.006s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_nglGetShaderiv__IIJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glCreateProgram in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glCreateProgram in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glCreateProgram in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glAttachShader in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glAttachShader in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glAttachShader in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glLinkProgram in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glLinkProgram in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glLinkProgram in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramiv in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramiv in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramiv in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramiv in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramiv in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramiv__IIJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramiv__IIJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.793+0300][8.007s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_nglGetProgramiv__IIJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramInfoLog in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramInfoLog in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramInfoLog in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramInfoLog in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramInfoLog in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramInfoLog__IIJJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetProgramInfoLog__IIJJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_nglGetProgramInfoLog__IIJJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glUseProgram in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glUseProgram in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glUseProgram in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL31C_nglGetUniformBlockIndex in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL31C_nglGetUniformBlockIndex in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL31C_nglGetUniformBlockIndex in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL31C_glUniformBlockBinding in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL31C_glUniformBlockBinding in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL31C_glUniformBlockBinding in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glDeleteShader in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glDeleteShader in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glDeleteShader in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_nglGenVertexArrays in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_nglGenVertexArrays in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_nglGenVertexArrays in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_nglGenVertexArrays in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_nglGenVertexArrays in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_nglGenVertexArrays__IJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_nglGenVertexArrays__IJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.008s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL30C_nglGenVertexArrays__IJ in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.794+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glBindVertexArray in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.794+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glBindVertexArray in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.794+0300][8.009s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL30C_glBindVertexArray in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glVertexBindingDivisor in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glVertexBindingDivisor in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL43C_glVertexBindingDivisor in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glEnableVertexAttribArray in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glEnableVertexAttribArray in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glEnableVertexAttribArray in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glVertexAttribFormat in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glVertexAttribFormat in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL43C_glVertexAttribFormat in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glVertexAttribBinding in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glVertexAttribBinding in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.795+0300][8.009s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL43C_glVertexAttribBinding in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.802+0300][8.016s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetUniformLocation in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.802+0300][8.016s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_nglGetUniformLocation in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.802+0300][8.016s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_nglGetUniformLocation in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.802+0300][8.016s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glUniform1i in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.802+0300][8.016s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL20C_glUniform1i in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.802+0300][8.016s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL20C_glUniform1i in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.822+0300][8.036s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.822+0300][8.036s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.822+0300][8.036s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:50.822+0300][8.036s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc74b50000
+[2026-12-14T17:53:50.822+0300][8.036s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV in library with handle 0x00007ffc6a330000
+[2026-12-14T17:53:50.822+0300][8.036s][11664][info][library  ] Failed to find Java_org_lwjgl_system_JNI_callPV__I_3IJ in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:50.822+0300][8.036s][11664][info][library  ] Found Java_org_lwjgl_system_JNI_callPV__I_3IJ in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:50.848+0300][8.062s][6960 ][info][gc       ] GC(20) Pause Young (Mixed) (G1 Evacuation Pause) 395M->159M(456M) 15.576ms
+[2026-12-14T17:53:50.848+0300][8.062s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 1243128100 ns, Reaching safepoint: 3500 ns, At safepoint: 15626400 ns, Leaving safepoint: 7900 ns, Total: 15637800 ns, Threads: 0 runnable, 21 total
+[2026-12-14T17:53:50.869+0300][8.082s][13296][info][os,thread] Thread "Unknown thread" started (tid: 22888, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.869+0300][8.083s][22888][info][os,thread] Thread is alive (tid: 22888, stacksize: 1024k).
+[2026-12-14T17:53:50.869+0300][8.083s][22888][info][os,thread] JavaThread exiting (name: "HandshakeCompletedNotify-Thread", tid: 22888).
+[2026-12-14T17:53:50.869+0300][8.083s][22888][info][os,thread] Thread finished (tid: 22888).
+[2026-12-14T17:53:50.900+0300][8.114s][11664][info][os,thread] Thread "Unknown thread" started (tid: 13848, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.900+0300][8.114s][7556 ][info][os,thread] Thread "Unknown thread" started (tid: 33320, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.900+0300][8.115s][11664][info][os,thread] Thread "Unknown thread" started (tid: 30524, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.900+0300][8.115s][13848][info][os,thread] Thread is alive (tid: 13848, stacksize: 1024k).
+[2026-12-14T17:53:50.901+0300][8.115s][33320][info][os,thread] Thread is alive (tid: 33320, stacksize: 1024k).
+[2026-12-14T17:53:50.901+0300][8.115s][13848][info][os,thread] Thread "Unknown thread" started (tid: 2244, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.901+0300][8.115s][30524][info][os,thread] Thread is alive (tid: 30524, stacksize: 1024k).
+[2026-12-14T17:53:50.901+0300][8.115s][33320][info][os,thread] Thread "Unknown thread" started (tid: 26376, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.901+0300][8.115s][30524][info][os,thread] Thread "Unknown thread" started (tid: 23416, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.901+0300][8.115s][26376][info][os,thread] Thread is alive (tid: 26376, stacksize: 1024k).
+[2026-12-14T17:53:50.901+0300][8.115s][26376][info][os,thread] Thread "Unknown thread" started (tid: 34892, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.901+0300][8.115s][23416][info][os,thread] Thread is alive (tid: 23416, stacksize: 1024k).
+[2026-12-14T17:53:50.901+0300][8.115s][2244 ][info][os,thread] Thread is alive (tid: 2244, stacksize: 1024k).
+[2026-12-14T17:53:50.901+0300][8.115s][34892][info][os,thread] Thread is alive (tid: 34892, stacksize: 1024k).
+[2026-12-14T17:53:50.908+0300][8.122s][11664][info][os,thread] Thread "Unknown thread" started (tid: 5456, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.908+0300][8.122s][11664][info][os,thread] Thread "Unknown thread" started (tid: 19244, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.908+0300][8.122s][13848][info][os,thread] Thread "Unknown thread" started (tid: 25076, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:53:50.908+0300][8.122s][5456 ][info][os,thread] Thread is alive (tid: 5456, stacksize: 1024k).
+[2026-12-14T17:53:50.909+0300][8.123s][19244][info][os,thread] Thread is alive (tid: 19244, stacksize: 1024k).
+[2026-12-14T17:53:50.909+0300][8.123s][25076][info][os,thread] Thread is alive (tid: 25076, stacksize: 1024k).
+[2026-12-14T17:53:51.001+0300][8.214s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glClearDepth in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.001+0300][8.214s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glClearDepth in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.001+0300][8.214s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glClearDepth in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.005+0300][8.219s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glDrawBuffer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.005+0300][8.219s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glDrawBuffer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.005+0300][8.219s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glDrawBuffer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.016+0300][8.230s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglMapNamedBufferRange in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.016+0300][8.230s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_nglMapNamedBufferRange in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.016+0300][8.230s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_nglMapNamedBufferRange in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.017+0300][8.232s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glUnmapNamedBuffer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.017+0300][8.232s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glUnmapNamedBuffer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.017+0300][8.232s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_glUnmapNamedBuffer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.018+0300][8.232s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glCopyNamedBufferSubData in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.018+0300][8.232s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glCopyNamedBufferSubData in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.018+0300][8.232s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_glCopyNamedBufferSubData in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.023+0300][8.237s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glScissor in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.023+0300][8.237s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glScissor in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.023+0300][8.237s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glScissor in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.023+0300][8.237s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glViewport in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.023+0300][8.237s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glViewport in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.023+0300][8.237s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glViewport in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.041+0300][8.256s][6960 ][info][gc       ] GC(21) Pause Young (Concurrent Start) (G1 Evacuation Pause) 403M->178M(552M) 9.784ms
+[2026-12-14T17:53:51.042+0300][8.256s][4304 ][info][gc       ] GC(22) Concurrent Mark Cycle
+[2026-12-14T17:53:51.042+0300][8.256s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 184142500 ns, Reaching safepoint: 55700 ns, At safepoint: 9836700 ns, Leaving safepoint: 16000 ns, Total: 9908400 ns, Threads: 8 runnable, 31 total
+[2026-12-14T17:53:51.053+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glBindVertexBuffer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.053+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glBindVertexBuffer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.053+0300][8.267s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL43C_glBindVertexBuffer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL15C_glBindBuffer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL15C_glBindBuffer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL15C_glBindBuffer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glDepthMask in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glDepthMask in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glDepthMask in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glEnablei in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glEnablei in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL30C_glEnablei in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.054+0300][8.267s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL14C_glBlendFuncSeparate in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.054+0300][8.268s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL14C_glBlendFuncSeparate in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.054+0300][8.268s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL14C_glBlendFuncSeparate in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.054+0300][8.268s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glPolygonMode in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.054+0300][8.268s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glPolygonMode in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.054+0300][8.268s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glPolygonMode in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.058+0300][8.272s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glBindBufferRange in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.058+0300][8.272s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL30C_glBindBufferRange in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.058+0300][8.272s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL30C_glBindBufferRange in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.058+0300][8.272s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL32C_nglDrawElementsInstancedBaseVertex in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.058+0300][8.272s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL32C_nglDrawElementsInstancedBaseVertex in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.058+0300][8.272s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL32C_nglDrawElementsInstancedBaseVertex in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.080+0300][8.294s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_glBindSampler in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.080+0300][8.294s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL33C_glBindSampler in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.080+0300][8.294s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL33C_glBindSampler in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glDisable in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL11C_glDisable in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL11C_glDisable in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glBlitNamedFramebuffer in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL45C_glBlitNamedFramebuffer in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL45C_glBlitNamedFramebuffer in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL32C_glFenceSync in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL32C_glFenceSync in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.081+0300][8.295s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL32C_glFenceSync in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.117+0300][8.332s][6960 ][info][codecache] Allocation rate: 1608.878 KB/s, time to aggressive unloading: 17.078 s, cold timeout: 4.269 s, cold gc count: 2, used: 16.368 MB (34.099%), last used: 13.532 MB (28.193%), gc interval: 1.767 s
+[2026-12-14T17:53:51.117+0300][8.332s][6960 ][info][gc       ] GC(22) Pause Remark 306M->306M(552M) 3.427ms
+[2026-12-14T17:53:51.117+0300][8.332s][6960 ][info][safepoint] Safepoint "G1PauseRemark", Time since last: 72374900 ns, Reaching safepoint: 56000 ns, At safepoint: 3439800 ns, Leaving safepoint: 9600 ns, Total: 3505400 ns, Threads: 8 runnable, 31 total
+[2026-12-14T17:53:51.127+0300][8.341s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL32C_nglClientWaitSync in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.127+0300][8.341s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL32C_nglClientWaitSync in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.127+0300][8.341s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL32C_nglClientWaitSync in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.127+0300][8.341s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL32C_glDeleteSync in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.127+0300][8.341s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL32C_glDeleteSync in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.127+0300][8.341s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL32C_glDeleteSync in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.144+0300][8.358s][6960 ][info][gc       ] GC(22) Pause Cleanup 370M->370M(552M) 0.023ms
+[2026-12-14T17:53:51.144+0300][8.358s][6960 ][info][safepoint] Safepoint "G1PauseCleanup", Time since last: 26654500 ns, Reaching safepoint: 25600 ns, At safepoint: 68200 ns, Leaving safepoint: 7100 ns, Total: 100900 ns, Threads: 4 runnable, 31 total
+[2026-12-14T17:53:51.144+0300][8.359s][4304 ][info][gc       ] GC(22) Concurrent Mark Cycle 103.361ms
+[2026-12-14T17:53:51.146+0300][8.360s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glVertexAttribIFormat in library with handle 0x00007ffc76a40000
+[2026-12-14T17:53:51.147+0300][8.360s][11664][info][library  ] Failed to find Java_org_lwjgl_opengl_GL43C_glVertexAttribIFormat in library with handle 0x00007ffc6ef60000
+[2026-12-14T17:53:51.147+0300][8.360s][11664][info][library  ] Found Java_org_lwjgl_opengl_GL43C_glVertexAttribIFormat in library with handle 0x00007ffc748f0000
+[2026-12-14T17:53:51.198+0300][8.412s][6960 ][info][gc       ] GC(23) Pause Young (Prepare Mixed) (G1 Evacuation Pause) 478M->191M(552M) 7.810ms
+[2026-12-14T17:53:51.198+0300][8.412s][6960 ][info][safepoint] Safepoint "G1CollectForAllocation", Time since last: 45880500 ns, Reaching safepoint: 26200 ns, At safepoint: 7866500 ns, Leaving safepoint: 11500 ns, Total: 7904200 ns, Threads: 3 runnable, 31 total

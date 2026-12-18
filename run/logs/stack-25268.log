@@ -1,0 +1,113 @@
+[2026-12-14T18:05:49.980+0300][1420][info][os,thread] The SetThreadDescription API is available.
+[2026-12-14T18:05:49.981+0300][1420][debug][os,thread] Thread 1420 stack guard pages activated: 0x000000e966a00000-0x000000e966a04000.
+[2026-12-14T18:05:49.983+0300][1420][info ][os,thread] Thread "GC Thread#0" started (tid: 24664, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.983+0300][1420][info ][os,thread] Thread "G1 Main Marker" started (tid: 21744, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.983+0300][1420][info ][os,thread] Thread "G1 Conc#0" started (tid: 32048, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.983+0300][24664][info ][os,thread] Thread is alive (tid: 24664, stacksize: 1024k).
+[2026-12-14T18:05:49.983+0300][21744][info ][os,thread] Thread is alive (tid: 21744, stacksize: 1024k).
+[2026-12-14T18:05:49.983+0300][24664][debug][os,thread] Thread 24664 stack dimensions: 0x000000e966b00000-0x000000e966c00000 (1024k).
+[2026-12-14T18:05:49.983+0300][21744][debug][os,thread] Thread 21744 stack dimensions: 0x000000e966c00000-0x000000e966d00000 (1024k).
+[2026-12-14T18:05:49.983+0300][24664][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: GC Thread#0
+[2026-12-14T18:05:49.983+0300][21744][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: G1 Main Marker
+[2026-12-14T18:05:49.983+0300][32048][info ][os,thread] Thread is alive (tid: 32048, stacksize: 1024k).
+[2026-12-14T18:05:49.983+0300][32048][debug][os,thread] Thread 32048 stack dimensions: 0x000000e966d00000-0x000000e966e00000 (1024k).
+[2026-12-14T18:05:49.983+0300][32048][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: G1 Conc#0
+[2026-12-14T18:05:49.984+0300][1420 ][info ][os,thread] Thread "G1 Refine#0" started (tid: 25884, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.984+0300][1420 ][info ][os,thread] Thread "G1 Service" started (tid: 32920, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.984+0300][25884][info ][os,thread] Thread is alive (tid: 25884, stacksize: 1024k).
+[2026-12-14T18:05:49.984+0300][25884][debug][os,thread] Thread 25884 stack dimensions: 0x000000e966e00000-0x000000e966f00000 (1024k).
+[2026-12-14T18:05:49.984+0300][25884][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: G1 Refine#0
+[2026-12-14T18:05:49.984+0300][32920][info ][os,thread] Thread is alive (tid: 32920, stacksize: 1024k).
+[2026-12-14T18:05:49.984+0300][32920][debug][os,thread] Thread 32920 stack dimensions: 0x000000e966f00000-0x000000e967000000 (1024k).
+[2026-12-14T18:05:49.984+0300][32920][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: G1 Service
+[2026-12-14T18:05:49.989+0300][1420 ][info ][os,thread] Thread "ArchiveWorkerThread" started (tid: 8144, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.989+0300][8144 ][info ][os,thread] Thread is alive (tid: 8144, stacksize: 1024k).
+[2026-12-14T18:05:49.990+0300][8144 ][debug][os,thread] Thread 8144 stack dimensions: 0x000000e967000000-0x000000e967100000 (1024k).
+[2026-12-14T18:05:49.990+0300][8144 ][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: ArchiveWorkerThread
+[2026-12-14T18:05:49.990+0300][8144 ][info ][os,thread] Thread "ArchiveWorkerThread" started (tid: 28016, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.990+0300][8144 ][info ][os,thread] Thread "ArchiveWorkerThread" started (tid: 26084, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.990+0300][28016][info ][os,thread] Thread is alive (tid: 28016, stacksize: 1024k).
+[2026-12-14T18:05:49.990+0300][26084][info ][os,thread] Thread is alive (tid: 26084, stacksize: 1024k).
+[2026-12-14T18:05:49.990+0300][28016][debug][os,thread] Thread 28016 stack dimensions: 0x000000e967100000-0x000000e967200000 (1024k).
+[2026-12-14T18:05:49.990+0300][26084][debug][os,thread] Thread 26084 stack dimensions: 0x000000e967200000-0x000000e967300000 (1024k).
+[2026-12-14T18:05:49.990+0300][28016][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: ArchiveWorkerThread
+[2026-12-14T18:05:49.990+0300][26084][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: ArchiveWorkerThread
+[2026-12-14T18:05:49.990+0300][26084][info ][os,thread] Thread finished (tid: 26084).
+[2026-12-14T18:05:49.990+0300][8144 ][info ][os,thread] Thread finished (tid: 8144).
+[2026-12-14T18:05:49.990+0300][28016][info ][os,thread] Thread finished (tid: 28016).
+[2026-12-14T18:05:49.991+0300][1420 ][info ][os,thread] Thread "VM Periodic Task Thread" started (tid: 22816, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.991+0300][22816][info ][os,thread] Thread is alive (tid: 22816, stacksize: 1024k).
+[2026-12-14T18:05:49.991+0300][22816][debug][os,thread] Thread 22816 stack dimensions: 0x000000e967000000-0x000000e967100000 (1024k).
+[2026-12-14T18:05:49.991+0300][22816][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: VM Periodic Task Thread
+[2026-12-14T18:05:49.994+0300][1420 ][info ][os,thread] Thread "VM Thread" started (tid: 18488, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.994+0300][18488][info ][os,thread] Thread is alive (tid: 18488, stacksize: 1024k).
+[2026-12-14T18:05:49.994+0300][18488][debug][os,thread] Thread 18488 stack dimensions: 0x000000e967100000-0x000000e967200000 (1024k).
+[2026-12-14T18:05:49.994+0300][18488][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: VM Thread
+[2026-12-14T18:05:49.999+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 19720, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.999+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 5116, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.999+0300][19720][info ][os,thread] Thread is alive (tid: 19720, stacksize: 1024k).
+[2026-12-14T18:05:49.999+0300][19720][debug][os,thread] Thread 19720 stack dimensions: 0x000000e967200000-0x000000e967300000 (1024k).
+[2026-12-14T18:05:49.999+0300][19720][debug][os,thread] Thread 19720 stack guard pages activated: 0x000000e967200000-0x000000e967204000.
+[2026-12-14T18:05:49.999+0300][5116 ][info ][os,thread] Thread is alive (tid: 5116, stacksize: 1024k).
+[2026-12-14T18:05:49.999+0300][5116 ][debug][os,thread] Thread 5116 stack dimensions: 0x000000e967300000-0x000000e967400000 (1024k).
+[2026-12-14T18:05:49.999+0300][5116 ][debug][os,thread] Thread 5116 stack guard pages activated: 0x000000e967300000-0x000000e967304000.
+[2026-12-14T18:05:49.999+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 35000, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.999+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 12188, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.999+0300][35000][info ][os,thread] Thread is alive (tid: 35000, stacksize: 1024k).
+[2026-12-14T18:05:49.999+0300][35000][debug][os,thread] Thread 35000 stack dimensions: 0x000000e967400000-0x000000e967500000 (1024k).
+[2026-12-14T18:05:49.999+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 27340, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.999+0300][35000][debug][os,thread] Thread 35000 stack guard pages activated: 0x000000e967400000-0x000000e967404000.
+[2026-12-14T18:05:49.999+0300][12188][info ][os,thread] Thread is alive (tid: 12188, stacksize: 1024k).
+[2026-12-14T18:05:49.999+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 11608, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.999+0300][27340][info ][os,thread] Thread is alive (tid: 27340, stacksize: 1024k).
+[2026-12-14T18:05:49.999+0300][12188][debug][os,thread] Thread 12188 stack dimensions: 0x000000e967500000-0x000000e967600000 (1024k).
+[2026-12-14T18:05:49.999+0300][27340][debug][os,thread] Thread 27340 stack dimensions: 0x000000e967600000-0x000000e967700000 (1024k).
+[2026-12-14T18:05:49.999+0300][12188][debug][os,thread] Thread 12188 stack guard pages activated: 0x000000e967500000-0x000000e967504000.
+[2026-12-14T18:05:49.999+0300][27340][debug][os,thread] Thread 27340 stack guard pages activated: 0x000000e967600000-0x000000e967604000.
+[2026-12-14T18:05:49.999+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 6800, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:49.999+0300][11608][info ][os,thread] Thread is alive (tid: 11608, stacksize: 1024k).
+[2026-12-14T18:05:49.999+0300][11608][debug][os,thread] Thread 11608 stack dimensions: 0x000000e967700000-0x000000e967800000 (1024k).
+[2026-12-14T18:05:49.999+0300][11608][debug][os,thread] Thread 11608 stack guard pages activated: 0x000000e967700000-0x000000e967704000.
+[2026-12-14T18:05:50.000+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 9388, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:50.000+0300][6800 ][info ][os,thread] Thread is alive (tid: 6800, stacksize: 1024k).
+[2026-12-14T18:05:50.000+0300][6800 ][debug][os,thread] Thread 6800 stack dimensions: 0x000000e967800000-0x000000e967900000 (1024k).
+[2026-12-14T18:05:50.000+0300][6800 ][debug][os,thread] Thread 6800 stack guard pages activated: 0x000000e967800000-0x000000e967804000.
+[2026-12-14T18:05:50.000+0300][9388 ][info ][os,thread] Thread is alive (tid: 9388, stacksize: 1024k).
+[2026-12-14T18:05:50.000+0300][9388 ][debug][os,thread] Thread 9388 stack dimensions: 0x000000e967900000-0x000000e967a00000 (1024k).
+[2026-12-14T18:05:50.000+0300][9388 ][debug][os,thread] Thread 9388 stack guard pages activated: 0x000000e967900000-0x000000e967904000.
+[2026-12-14T18:05:50.001+0300][19720][trace][os,thread] Pretouching thread stack for 19720: [0x000000e96720bff0 - 0x000000e9672ffb50), (998240 bytes).
+[2026-12-14T18:05:50.001+0300][5116 ][trace][os,thread] Pretouching thread stack for 5116: [0x000000e96730bff0 - 0x000000e9673ffda0), (998832 bytes).
+[2026-12-14T18:05:50.001+0300][19720][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: Reference Handler
+[2026-12-14T18:05:50.001+0300][5116 ][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: Finalizer
+[2026-12-14T18:05:50.001+0300][12188][trace][os,thread] Pretouching thread stack for 12188: [0x000000e96750bff0 - 0x000000e9675ff700), (997136 bytes).
+[2026-12-14T18:05:50.001+0300][12188][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: Attach Listener
+[2026-12-14T18:05:50.001+0300][11608][trace][os,thread] Pretouching thread stack for 11608: [0x000000e96770bff0 - 0x000000e9677ff5d0), (996832 bytes).
+[2026-12-14T18:05:50.001+0300][11608][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: Monitor Deflation Thread
+[2026-12-14T18:05:50.001+0300][9388 ][trace][os,thread] Pretouching thread stack for 9388: [0x000000e96790bff0 - 0x000000e9679ff5f0), (996864 bytes).
+[2026-12-14T18:05:50.001+0300][35000][trace][os,thread] Pretouching thread stack for 35000: [0x000000e96740bff0 - 0x000000e9674ffa40), (997968 bytes).
+[2026-12-14T18:05:50.001+0300][9388 ][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: C1 CompilerThread0
+[2026-12-14T18:05:50.001+0300][35000][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: Signal Dispatcher
+[2026-12-14T18:05:50.001+0300][6800 ][trace][os,thread] Pretouching thread stack for 6800: [0x000000e96780bff0 - 0x000000e9678ffc80), (998544 bytes).
+[2026-12-14T18:05:50.001+0300][6800 ][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: C2 CompilerThread0
+[2026-12-14T18:05:50.001+0300][27340][trace][os,thread] Pretouching thread stack for 27340: [0x000000e96760bff0 - 0x000000e9676ff7e0), (997360 bytes).
+[2026-12-14T18:05:50.001+0300][27340][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: Service Thread
+[2026-12-14T18:05:50.004+0300][1420 ][info ][os,thread] Thread "Unknown thread" started (tid: 15028, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T18:05:50.004+0300][15028][info ][os,thread] Thread is alive (tid: 15028, stacksize: 1024k).
+[2026-12-14T18:05:50.005+0300][15028][debug][os,thread] Thread 15028 stack dimensions: 0x000000e967a00000-0x000000e967b00000 (1024k).
+[2026-12-14T18:05:50.005+0300][15028][debug][os,thread] Thread 15028 stack guard pages activated: 0x000000e967a00000-0x000000e967a04000.
+[2026-12-14T18:05:50.005+0300][1420 ][debug][os,thread] Thread 1420 stack guard pages removed: 0x000000e966a00000-0x000000e966a04000.
+[2026-12-14T18:05:50.005+0300][1420 ][info ][os,thread] JavaThread detaching (name: "main", tid: 1420).
+[2026-12-14T18:05:50.005+0300][1420 ][info ][os,thread] Thread attached (tid: 1420, stack: 0x000000e966b00000 - 0x000000e966a00000 (1024K) ).
+[2026-12-14T18:05:50.005+0300][1420 ][debug][os,thread] Thread 1420 stack guard pages activated: 0x000000e966a00000-0x000000e966a04000.
+[2026-12-14T18:05:50.005+0300][22816][info ][os,thread] Thread finished (tid: 22816).
+[2026-12-14T18:05:50.005+0300][25884][info ][os,thread] Thread finished (tid: 25884).
+[2026-12-14T18:05:50.005+0300][32920][info ][os,thread] Thread finished (tid: 32920).
+[2026-12-14T18:05:50.005+0300][21744][info ][os,thread] Thread finished (tid: 21744).
+[2026-12-14T18:05:50.005+0300][1420 ][debug][os,thread] Thread 1420 stack guard pages removed: 0x000000e966a00000-0x000000e966a04000.
+[2026-12-14T18:05:50.005+0300][35000][debug][os,thread] Thread 35000 stack guard pages removed: 0x000000e967400000-0x000000e967404000.
+[2026-12-14T18:05:50.005+0300][1420 ][info ][os,thread] JavaThread exiting (name: "DestroyJavaVM", tid: 1420).
+[2026-12-14T18:05:50.005+0300][35000][info ][os,thread] JavaThread exiting (name: "Signal Dispatcher", tid: 35000).
+[2026-12-14T18:05:50.005+0300][35000][info ][os,thread] Thread finished (tid: 35000).
+[2026-12-14T18:05:50.005+0300][15028][trace][os,thread] Pretouching thread stack for 15028: [0x000000e967a0bff0 - 0x000000e967aff760), (997232 bytes).
+[2026-12-14T18:05:50.005+0300][15028][trace][os,thread] set_native_thread_name: SetThreadDescription succeeded - new name: Notification Thread
+[2026-12-14T18:05:50.005+0300][18488][info ][os,thread] Thread finished (tid: 18488).

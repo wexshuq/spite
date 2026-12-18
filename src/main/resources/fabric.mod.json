@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "spite",
+  "version": "${version}",
+  "name": "MinecraftCheat",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/spite/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "io.wexshuq.spite.Client"
+    ]
+  },
+  "mixins": [
+    "spite.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

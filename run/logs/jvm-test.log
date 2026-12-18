@@ -1,0 +1,51 @@
+[2026-12-14T17:52:30.884+0300][0.006s][2524][info][os,thread] The SetThreadDescription API is available.
+[2026-12-14T17:52:30.886+0300][0.008s][2524][info][gc       ] Using G1
+[2026-12-14T17:52:30.886+0300][0.008s][2524][info][os,thread] Thread "GC Thread#0" started (tid: 34636, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.887+0300][0.009s][2524][info][os,thread] Thread "G1 Main Marker" started (tid: 7580, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.887+0300][0.009s][34636][info][os,thread] Thread is alive (tid: 34636, stacksize: 1024k).
+[2026-12-14T17:52:30.887+0300][0.009s][2524 ][info][os,thread] Thread "G1 Conc#0" started (tid: 34296, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.887+0300][0.009s][7580 ][info][os,thread] Thread is alive (tid: 7580, stacksize: 1024k).
+[2026-12-14T17:52:30.887+0300][0.009s][34296][info][os,thread] Thread is alive (tid: 34296, stacksize: 1024k).
+[2026-12-14T17:52:30.888+0300][0.010s][2524 ][info][os,thread] Thread "G1 Refine#0" started (tid: 13228, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.888+0300][0.010s][2524 ][info][os,thread] Thread "G1 Service" started (tid: 35404, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.888+0300][0.010s][13228][info][os,thread] Thread is alive (tid: 13228, stacksize: 1024k).
+[2026-12-14T17:52:30.888+0300][0.010s][35404][info][os,thread] Thread is alive (tid: 35404, stacksize: 1024k).
+[2026-12-14T17:52:30.893+0300][0.015s][2524 ][info][os,thread] Thread "ArchiveWorkerThread" started (tid: 27768, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.893+0300][0.015s][27768][info][os,thread] Thread is alive (tid: 27768, stacksize: 1024k).
+[2026-12-14T17:52:30.893+0300][0.015s][27768][info][os,thread] Thread "ArchiveWorkerThread" started (tid: 18296, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.894+0300][0.015s][27768][info][os,thread] Thread "ArchiveWorkerThread" started (tid: 4740, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.894+0300][0.015s][18296][info][os,thread] Thread is alive (tid: 18296, stacksize: 1024k).
+[2026-12-14T17:52:30.894+0300][0.015s][4740 ][info][os,thread] Thread is alive (tid: 4740, stacksize: 1024k).
+[2026-12-14T17:52:30.894+0300][0.016s][18296][info][os,thread] Thread finished (tid: 18296).
+[2026-12-14T17:52:30.894+0300][0.016s][4740 ][info][os,thread] Thread finished (tid: 4740).
+[2026-12-14T17:52:30.894+0300][0.016s][27768][info][os,thread] Thread finished (tid: 27768).
+[2026-12-14T17:52:30.895+0300][0.017s][2524 ][info][os,thread] Thread "VM Periodic Task Thread" started (tid: 34584, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.895+0300][0.017s][34584][info][os,thread] Thread is alive (tid: 34584, stacksize: 1024k).
+[2026-12-14T17:52:30.897+0300][0.019s][2524 ][info][os,thread] Thread "VM Thread" started (tid: 4284, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.897+0300][0.019s][4284 ][info][os,thread] Thread is alive (tid: 4284, stacksize: 1024k).
+[2026-12-14T17:52:30.902+0300][0.024s][2524 ][info][os,thread] Thread "Unknown thread" started (tid: 18792, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.902+0300][0.024s][2524 ][info][os,thread] Thread "Unknown thread" started (tid: 31276, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.902+0300][0.024s][18792][info][os,thread] Thread is alive (tid: 18792, stacksize: 1024k).
+[2026-12-14T17:52:30.902+0300][0.024s][31276][info][os,thread] Thread is alive (tid: 31276, stacksize: 1024k).
+[2026-12-14T17:52:30.902+0300][0.025s][2524 ][info][os,thread] Thread "Unknown thread" started (tid: 10472, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.903+0300][0.025s][2524 ][info][os,thread] Thread "Unknown thread" started (tid: 13436, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.903+0300][0.025s][2524 ][info][os,thread] Thread "Unknown thread" started (tid: 3460, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.903+0300][0.025s][2524 ][info][os,thread] Thread "Unknown thread" started (tid: 23072, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.903+0300][0.025s][2524 ][info][os,thread] Thread "Unknown thread" started (tid: 34072, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.903+0300][0.025s][10472][info][os,thread] Thread is alive (tid: 10472, stacksize: 1024k).
+[2026-12-14T17:52:30.903+0300][0.025s][13436][info][os,thread] Thread is alive (tid: 13436, stacksize: 1024k).
+[2026-12-14T17:52:30.903+0300][0.025s][3460 ][info][os,thread] Thread is alive (tid: 3460, stacksize: 1024k).
+[2026-12-14T17:52:30.903+0300][0.025s][23072][info][os,thread] Thread is alive (tid: 23072, stacksize: 1024k).
+[2026-12-14T17:52:30.903+0300][0.025s][34072][info][os,thread] Thread is alive (tid: 34072, stacksize: 1024k).
+[2026-12-14T17:52:30.906+0300][0.027s][2524 ][info][os,thread] Thread "Unknown thread" started (tid: 26044, attributes: stacksize: default, flags: CREATE_SUSPENDED STACK_SIZE_PARAM_IS)
+[2026-12-14T17:52:30.906+0300][0.027s][26044][info][os,thread] Thread is alive (tid: 26044, stacksize: 1024k).
+[2026-12-14T17:52:30.906+0300][0.028s][2524 ][info][os,thread] JavaThread detaching (name: "main", tid: 2524).
+[2026-12-14T17:52:30.906+0300][0.028s][2524 ][info][os,thread] Thread attached (tid: 2524, stack: 0x000000efac600000 - 0x000000efac500000 (1024K) ).
+[2026-12-14T17:52:30.906+0300][0.028s][34584][info][os,thread] Thread finished (tid: 34584).
+[2026-12-14T17:52:30.906+0300][0.028s][13228][info][os,thread] Thread finished (tid: 13228).
+[2026-12-14T17:52:30.906+0300][0.028s][35404][info][os,thread] Thread finished (tid: 35404).
+[2026-12-14T17:52:30.906+0300][0.028s][7580 ][info][os,thread] Thread finished (tid: 7580).
+[2026-12-14T17:52:30.906+0300][0.028s][2524 ][info][os,thread] JavaThread exiting (name: "DestroyJavaVM", tid: 2524).
+[2026-12-14T17:52:30.906+0300][0.028s][10472][info][os,thread] JavaThread exiting (name: "Signal Dispatcher", tid: 10472).
+[2026-12-14T17:52:30.906+0300][0.028s][10472][info][os,thread] Thread finished (tid: 10472).
+[2026-12-14T17:52:30.906+0300][0.028s][4284 ][info][os,thread] Thread finished (tid: 4284).
