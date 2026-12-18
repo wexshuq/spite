@@ -2,6 +2,7 @@
 *.iml
 out/
 gradle/
+gradle/wrapper
 target/
 build/
 .gradle/
