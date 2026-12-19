@@ -1,10 +1,13 @@
 package io.wexshuq.spite.modules;
 
-import io.wexshuq.spite.modules.impl.AutoSprint;
+import io.wexshuq.spite.modules.impl.movement.AutoSprint;
+import io.wexshuq.spite.modules.impl.render.FullBright;
+import io.wexshuq.spite.modules.impl.render.Hud;
+import org.jspecify.annotations.NonNull;
 
 import java.util.*;
 
-public class ModuleManager {
+public final class ModuleManager {
 
 
     private final Map<String, Module> modules = new HashMap<>();
@@ -12,18 +15,34 @@ public class ModuleManager {
 
     public void load() {
         register(new AutoSprint());
+        register(new Hud());
+        register(new FullBright());
+    }
+
+    public Collection<Module> values() {
+        return Collections.unmodifiableCollection(modules.values());
     }
 
     public void register(Module clazz) {
-        modules.put(clazz.getName(), clazz);
+        if (modules.putIfAbsent(clazz.getName(), clazz) != null) {
+            throw new IllegalStateException(
+                    "Duplicate module: " + clazz.getName()
+            );
+        }
     }
 
+    public void toggleByKey(int key) {
+        for (Module module : modules.values()) {
+            if (module.getBind() == key) {
+                module.toggle();
+            }
+        }
+    }
 
-    public Optional<Module> get(String name) {
+    public @NonNull Optional<Module> get(String name) {
         return Optional.ofNullable(modules.get(name));
     }
 
-    @SuppressWarnings("unchecked")
     public <T extends Module> Optional<T> get(Class<T> clazz) {
         if (clazz == null) return Optional.empty();
         return modules.values().stream()

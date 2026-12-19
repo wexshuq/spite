@@ -1,4 +1,4 @@
-package io.wexshuq.spite.modules.impl;
+package io.wexshuq.spite.modules.impl.movement;
 
 import com.google.common.eventbus.Subscribe;
 import io.wexshuq.spite.event.impl.EventUpdate;
@@ -14,9 +14,15 @@ public class AutoSprint extends Module {
         toggle();
     }
 
-    @Subscribe
-    public void onUpdateEvent(EventUpdate update) {
-        System.out.println("Event Update");
+
+    @Override
+    protected void onEnable() {
+
+    }
+
+    @Override
+    protected void onDisable() {
+
     }
 
 }

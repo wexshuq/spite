@@ -14,11 +14,11 @@ darknessEffectScale:1.0
 glintSpeed:0.5
 glintStrength:0.75
 preferredGraphicsBackend:"opengl"
-graphicsPreset:"fancy"
+graphicsPreset:"custom"
 prioritizeChunkUpdates:1
 fullscreen:false
 exclusiveFullscreen:false
-gamma:0.5
+gamma:1.0
 guiScale:2
 maxAnisotropyBit:1
 textureFiltering:1

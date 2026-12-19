@@ -1,0 +1,33 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:rabbit": 1,
+      "minecraft:sheep": 1
+    },
+    "minecraft:used": {
+      "minecraft:grass_block": 13,
+      "minecraft:dirt": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:rabbit_foot": 1,
+      "minecraft:rabbit": 1,
+      "minecraft:wildflowers": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 8737,
+      "minecraft:walk_one_cm": 2879,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 2,
+      "minecraft:play_time": 8737,
+      "minecraft:damage_dealt": 85,
+      "minecraft:jump": 110,
+      "minecraft:time_since_death": 8737,
+      "minecraft:sprint_one_cm": 6710,
+      "minecraft:total_world_time": 9854,
+      "minecraft:fly_one_cm": 24102,
+      "minecraft:crouch_one_cm": 73,
+      "minecraft:sneak_time": 4
+    }
+  },
+  "DataVersion": 4903
+}

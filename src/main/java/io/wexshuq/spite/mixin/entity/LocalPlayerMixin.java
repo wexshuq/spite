@@ -21,7 +21,7 @@ public class LocalPlayerMixin {
     @Inject(at = @At("HEAD"), method = "tick")
     public void tick(CallbackInfo ci){
         if(client.player != null && client.level != null){
-            Client.getInstance().getEventBus().post(new EventUpdate());
+            Client.getInstance().post(new EventUpdate());
         }
     }
 }

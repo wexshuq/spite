@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:wildflowers": 1
+    },
+    "minecraft:used": {
+      "minecraft:wildflowers": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 723,
+      "minecraft:walk_one_cm": 289,
+      "minecraft:total_world_time": 723,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 723,
+      "minecraft:time_since_death": 723
+    }
+  },
+  "DataVersion": 4903
+}

@@ -23,6 +23,19 @@ dependencies {
 
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
+	def imguiVersion = '1.92.7.1'
+	implementation include("io.github.spair:imgui-java-binding:$imguiVersion")
+	['windows', 'linux', 'macos'].each { platform ->
+		runtimeOnly include("io.github.spair:imgui-java-natives-$platform:$imguiVersion")
+	}
+
+	testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}
+
+test {
+	useJUnitPlatform()
+	systemProperty 'java.awt.headless', 'true'
 }
 
 processResources {

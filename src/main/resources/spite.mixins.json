@@ -3,9 +3,6 @@
   "minVersion": "0.8",
   "package": "io.wexshuq.spite.mixin",
   "compatibilityLevel": "JAVA_25",
-  "mixins": [
-    "MinecraftMixin"
-  ],
   "injectors": {
     "defaultRequire": 1
   },
@@ -13,6 +10,11 @@
     "requireAnnotations": true
   },
   "client": [
-    "entity.LocalPlayerMixin"
+    "KeyboardHandlerMixin",
+    "MinecraftMixin",
+    "entity.LocalPlayerMixin",
+    "render.GameRendererMixin",
+    "render.HudMixin",
+    "render.LightmapRenderStateExtractorMixin"
   ]
 }

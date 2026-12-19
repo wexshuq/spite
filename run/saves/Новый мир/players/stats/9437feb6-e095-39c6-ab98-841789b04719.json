@@ -1,0 +1,33 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:grass_block": 1
+    },
+    "minecraft:killed": {
+      "minecraft:donkey": 2,
+      "minecraft:sheep": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:white_wool": 1,
+      "minecraft:mutton": 2
+    },
+    "minecraft:used": {
+      "minecraft:grass_block": 4,
+      "minecraft:dirt": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 5582,
+      "minecraft:time_since_rest": 1686,
+      "minecraft:walk_one_cm": 1867,
+      "minecraft:total_world_time": 16841,
+      "minecraft:fly_one_cm": 25697,
+      "minecraft:mob_kills": 3,
+      "minecraft:play_time": 1686,
+      "minecraft:damage_dealt": 505,
+      "minecraft:jump": 109,
+      "minecraft:time_since_death": 1686,
+      "minecraft:drop": 1
+    }
+  },
+  "DataVersion": 4903
+}

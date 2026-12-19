@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:grass_block": 20,
+      "minecraft:short_grass": 3
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 977,
+      "minecraft:time_since_rest": 6000,
+      "minecraft:walk_one_cm": 472,
+      "minecraft:total_world_time": 6000,
+      "minecraft:fly_one_cm": 6782,
+      "minecraft:play_time": 6000,
+      "minecraft:damage_dealt": 185,
+      "minecraft:jump": 37,
+      "minecraft:time_since_death": 6000
+    }
+  },
+  "DataVersion": 4903
+}
