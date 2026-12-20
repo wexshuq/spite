@@ -8,6 +8,7 @@ import io.wexshuq.spite.event.impl.render.IGURenderEvent;
 import io.wexshuq.spite.modules.Category;
 import io.wexshuq.spite.modules.Module;
 import io.wexshuq.spite.modules.Registry;
+import io.wexshuq.spite.modules.settings.BooleanSetting;
 import io.wexshuq.spite.utils.render.imgui.ImGuiFonts;
 import org.lwjgl.glfw.GLFW;
 
@@ -17,6 +18,8 @@ import static io.wexshuq.spite.utils.render.imgui.SpiteTheme.*;
 
 @Registry(name = "Hud", category = Category.VISUALS, description = "Spite Client", bind = GLFW.GLFW_KEY_M)
 public class Hud extends Module {
+
+    private final BooleanSetting sUser = new BooleanSetting("Show User", false, () -> true);
 
     public Hud() {
         toggle();
@@ -41,7 +44,7 @@ public class Hud extends Module {
         fonts.bigInter.drawAnimated(draw, 30, 32, StyleOne, StyleTwo, title);
         draw.addLine(divider, 24, divider, 42, TRACK);
         fonts.regular.draw(draw, details, 32, TEXT, fps);
-        if (showUser) {
+        if (showUser && sUser.getValue()) {
             draw.addCircleFilled(right - extra, 33, 2, ACCENT);
             fonts.regular.draw(draw, right - extra + 13, 32, MUTED, user);
         }

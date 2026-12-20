@@ -54,7 +54,7 @@ public final class ImGuiSystem implements AutoCloseable {
                 }
             });
             fonts = new ImGuiFonts(io, textures);
-            SpiteTheme.applyWhite();
+            SpiteTheme.applyBlack();
             input.attach(io);
         } catch (RuntimeException | Error failure) {
             ImGui.destroyContext(context);

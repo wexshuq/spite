@@ -44,7 +44,6 @@ public final class MainScreen extends ImGuiScreen {
 
     @Override
     public void drawImGui() {
-        applyBlack();
         float screenWidth = ImGui.getIO().getDisplaySizeX();
         float screenHeight = ImGui.getIO().getDisplaySizeY();
         ImGui.getBackgroundDrawList().addRectFilled(0, 0, screenWidth, screenHeight, 0x87090504);
