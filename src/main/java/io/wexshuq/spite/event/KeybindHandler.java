@@ -5,7 +5,6 @@ import io.wexshuq.spite.event.impl.EventKey;
 import io.wexshuq.spite.modules.ModuleManager;
 import io.wexshuq.spite.ui.screen.ImGuiScreen;
 import io.wexshuq.spite.ui.screen.MainScreen;
-import io.wexshuq.spite.ui.screen.ModuleTestScreen;
 import net.minecraft.client.Minecraft;
 import org.lwjgl.glfw.GLFW;
 
@@ -23,10 +22,7 @@ public final class KeybindHandler {
 
         if (!event.isPressed()) return;
         if (event.key() == GLFW.GLFW_KEY_UNKNOWN) return;
-        if (event.key() == GLFW.GLFW_KEY_INSERT && mc.gui.screen() instanceof ModuleTestScreen screen) {
-            screen.onClose();
-            return;
-        }
+
         if (event.key() == GLFW.GLFW_KEY_RIGHT_SHIFT && mc.gui.screen() instanceof ImGuiScreen screen) {
             screen.onClose();
             return;
@@ -38,10 +34,6 @@ public final class KeybindHandler {
             return;
         }
 
-        if (event.key() == GLFW.GLFW_KEY_INSERT) {
-            mc.gui.setScreen(new ModuleTestScreen(moduleManager));
-            return;
-        }
 
         moduleManager.toggleByKey(event.key());
     }

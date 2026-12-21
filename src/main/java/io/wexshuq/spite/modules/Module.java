@@ -1,7 +1,7 @@
 package io.wexshuq.spite.modules;
 
 import io.wexshuq.spite.Client;
-import io.wexshuq.spite.modules.settings.Setting;
+import io.wexshuq.spite.modules.settings.SettingEntry;
 import lombok.Getter;
 import lombok.Setter;
 import net.minecraft.client.Minecraft;
@@ -21,7 +21,10 @@ public abstract class Module {
     private boolean state;
 
     @Getter
-    private final List<Setting<?>> settings = new ArrayList<>();
+    private String ico;
+
+    @Getter
+    private final List<SettingEntry> settings = new ArrayList<>();
 
 
     protected Minecraft client = Minecraft.getInstance();
@@ -31,6 +34,7 @@ public abstract class Module {
 
         this.name = registry.name();
         this.description = registry.description();
+        this.ico = registry.ico();
         this.category = registry.category();
         this.bind = registry.bind();
 
@@ -54,7 +58,7 @@ public abstract class Module {
         }
     }
 
-    public void addSettings(Setting<?>... s) {
+    public void addSettings(SettingEntry... s) {
         settings.addAll(List.of(s));
     }
 

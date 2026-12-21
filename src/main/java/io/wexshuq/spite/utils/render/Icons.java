@@ -2,7 +2,7 @@ package io.wexshuq.spite.utils.render;
 
 import io.wexshuq.spite.modules.Category;
 
-/** Single-character glyphs for ImGuiFonts.icons. See docs/spite-icons.png. */
+
 public final class Icons {
 
     public static final String LOGO = "S";
@@ -113,6 +113,16 @@ public final class Icons {
     public static final String BOXES = "\uE2D0";
     public static final String GAMEPAD = "\uE0DF";
     public static final String AI_SPARK = "\uE900";
+
+
+    public static final class Modules {
+        public static final String AUTO_SPRINT = "\uE901";
+        public static final String ESP = "\uE902";
+        public static final String FULL_BRIGHT = "\uE903";
+        public static final String HUD = "\uE904";
+
+        private Modules() {}
+    }
 
     public static String forCategory(Category category) {
         return switch (category) {

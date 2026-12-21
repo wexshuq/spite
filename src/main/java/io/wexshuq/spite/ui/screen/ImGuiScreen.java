@@ -4,6 +4,7 @@ import imgui.ImGui;
 import imgui.flag.ImGuiPopupFlags;
 import imgui.internal.ImGuiContext;
 import io.wexshuq.spite.utils.render.imgui.ImGuiSystem;
+import io.wexshuq.spite.utils.render.imgui.ImGuiWidgets;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.CharacterEvent;
@@ -14,16 +15,19 @@ import org.lwjgl.glfw.GLFW;
 
 public abstract class ImGuiScreen extends Screen {
     protected final ImGuiSystem system;
+    protected final ImGuiWidgets widgets;
     private boolean escapePressed;
 
     protected ImGuiScreen(ImGuiSystem system, Component title) {
         super(title);
         this.system = system;
+        this.widgets = new ImGuiWidgets(system);
     }
 
     @Override
     protected void init() {
         system.initialize();
+        widgets.cancelKeybind();
         system.getInput().reset();
         escapePressed = false;
     }
@@ -41,11 +45,18 @@ public abstract class ImGuiScreen extends Screen {
 
     @Override
     public void tick() {
-        if (!minecraft.isWindowActive()) escapePressed = false;
+        if (!minecraft.isWindowActive()) {
+            escapePressed = false;
+            widgets.cancelKeybind();
+        }
     }
 
     @Override
     public boolean keyPressed(KeyEvent event) {
+        if (widgets.handleKey(event.key())) {
+            if (event.key() == GLFW.GLFW_KEY_ESCAPE) escapePressed = true;
+            return true;
+        }
         if (event.key() == GLFW.GLFW_KEY_ESCAPE) {
             if (escapePressed) return true;
             escapePressed = true;
@@ -101,6 +112,7 @@ public abstract class ImGuiScreen extends Screen {
 
     @Override
     public void removed() {
+        widgets.cancelKeybind();
         system.getInput().reset();
         escapePressed = false;
     }

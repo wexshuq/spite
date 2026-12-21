@@ -16,6 +16,7 @@ import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 
 public final class ImGuiFonts {
+    private static final String MONTSERRAT = "Montserrat-SemiBold";
     private static final short[] TEXT = {0x20, 0xff, 0x400, 0x52f, 0x2000, 0x206f, 0};
     private static final short[] ICONS = {0x20, 0x7e, (short) 0xe000, (short) 0xefff, 0};
 
@@ -25,19 +26,37 @@ public final class ImGuiFonts {
     public final Face title;
     public final Face titleBig;
     public final Face menuInter;
+    public final Face montserratSmall;
+    public final Face montserratRegular;
+    public final Face montserratMedium;
+    public final Face montserratBig;
+    public final Face montserratVeryBig;
     public final Face icons;
+    public final Face iconsSmall;
     public final Face iconsBig;
+    public final Face iconsVeryBig;
+    public final Face moduleIcons;
+    public final Face moduleIconsSmall;
 
     ImGuiFonts(ImGuiIO io, ImGuiTextureManager textures) {
         ImFontAtlas atlas = io.getFonts();
         regular = load(atlas, "inter", 17, TEXT);
         bigInter = load(atlas, "inter", 20, TEXT);
         small = load(atlas, "inter", 14, TEXT);
+        menuInter = load(atlas, "inter", 30, TEXT);
+        montserratSmall = load(atlas, MONTSERRAT, 14, TEXT);
+        montserratRegular = load(atlas, MONTSERRAT, 17, TEXT);
+        montserratMedium = load(atlas, MONTSERRAT, 20, TEXT);
+        montserratBig = load(atlas, MONTSERRAT, 25, TEXT);
+        montserratVeryBig = load(atlas, MONTSERRAT, 30, TEXT);
         title = load(atlas, "14006", 20, TEXT);
         titleBig = load(atlas, "14006", 30, TEXT);
-        menuInter = load(atlas, "inter", 30, TEXT);
         icons = load(atlas, "icons", 18, ICONS);
+        iconsSmall = load(atlas, "icons", 15, ICONS);
         iconsBig = load(atlas, "icons", 25, ICONS);
+        iconsVeryBig = load(atlas, "icons", 60, ICONS);
+        moduleIcons = load(atlas, "sModules-Icons", 22, ICONS);
+        moduleIconsSmall = load(atlas, "sModules-Icons", 18, ICONS);
         io.setFontDefault(regular.font());
 
         ImInt width = new ImInt();
@@ -92,6 +111,10 @@ public final class ImGuiFonts {
             return font.calcTextSizeAX(size, Float.MAX_VALUE, 0, text);
         }
 
+        public float height(String text, float maxWidth) {
+            return font.calcTextSizeAY(size, Float.MAX_VALUE, maxWidth, text);
+        }
+
         public float height(String text) {
             return font.calcTextSizeAY(size, Float.MAX_VALUE, 0, text);
         }
@@ -141,7 +164,15 @@ public final class ImGuiFonts {
         public void drawAnimated(ImDrawList draw, float x, float centerY, int from, int to, String text, Gradient gradient) {
             drawGradient(draw, x, centerY, text, (int) Math.ceil(width(text)), gradient, false, from, to);
         }
-
+        public void drawWrapped(ImDrawList draw, float x, float centerY,
+                                int color, String text, float maxWidth) {
+            draw.addText(font, size,
+                    Math.round(x),
+                    Math.round(centerY - size / 2f),
+                    color, text, maxWidth,
+                    draw.getClipRectMinX(), draw.getClipRectMinY(),
+                    draw.getClipRectMaxX(), draw.getClipRectMaxY());
+        }
         private void drawGradient(ImDrawList draw, float x, float centerY, String text, int width,
                                   Gradient gradient, boolean rainbow, int from, int to) {
             if (text.isEmpty()) return;

@@ -14,6 +14,13 @@ public final class SpiteTheme {
     public static int rgb(int color) {
         return 0xFF000000 | (Integer.reverseBytes(color) >>> 8);
     }
+    public static int rgba(int color) {
+        return (color & 0xFF000000) | (Integer.reverseBytes(color) >>> 8);
+
+    }
+    public static int withAlpha(int color, int alpha) {
+        return (color & 0x00FFFFFF) | (Math.clamp(alpha, 0, 255) << 24);
+    }
 
     public static void applyWhite() {
         ImGui.styleColorsLight();
@@ -49,6 +56,8 @@ public final class SpiteTheme {
         style.setFrameRounding(8);
         style.setFramePadding(10, 7);
         style.setItemSpacing(8, 8);
+        style.setChildRounding(10f);
+        style.setChildBorderSize(1f);
         style.setScrollbarSize(9);
         style.setColor(ImGuiCol.WindowBg, PANEL);
         style.setColor(ImGuiCol.Border, BORDER);

@@ -9,6 +9,7 @@ public @interface Registry {
 
     String name() default "null";
     String description() default "null";
+    String ico() default "";
     Category category() default Category.COMBAT;
     int bind () default -1;
 

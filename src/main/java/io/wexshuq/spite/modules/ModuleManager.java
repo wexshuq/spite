@@ -1,6 +1,7 @@
 package io.wexshuq.spite.modules;
 
 import io.wexshuq.spite.modules.impl.movement.AutoSprint;
+import io.wexshuq.spite.modules.impl.render.Esp;
 import io.wexshuq.spite.modules.impl.render.FullBright;
 import io.wexshuq.spite.modules.impl.render.Hud;
 import org.jspecify.annotations.NonNull;
@@ -17,6 +18,7 @@ public final class ModuleManager {
         register(new AutoSprint());
         register(new Hud());
         register(new FullBright());
+        register(new Esp());
     }
 
     public Collection<Module> values() {

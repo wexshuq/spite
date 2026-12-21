@@ -4,10 +4,11 @@ import com.google.common.eventbus.Subscribe;
 import io.wexshuq.spite.modules.Category;
 import io.wexshuq.spite.modules.Module;
 import io.wexshuq.spite.modules.Registry;
+import io.wexshuq.spite.utils.render.Icons;
 import net.minecraft.client.renderer.LightmapRenderStateExtractor;
 import net.minecraft.client.renderer.state.LightmapRenderState;
 
-@Registry(name = "FullBright", category = Category.VISUALS)
+@Registry(name = "FullBright", category = Category.VISUALS, ico = Icons.Modules.FULL_BRIGHT)
 public class FullBright extends Module {
 
     @Override

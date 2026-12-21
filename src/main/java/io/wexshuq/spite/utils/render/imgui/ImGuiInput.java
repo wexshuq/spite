@@ -1,6 +1,7 @@
 package io.wexshuq.spite.utils.render.imgui;
 
 import com.mojang.blaze3d.platform.Window;
+import imgui.ImGui;
 import imgui.ImGuiIO;
 import imgui.flag.ImGuiKey;
 import io.wexshuq.spite.ui.screen.ImGuiScreen;
@@ -83,6 +84,11 @@ public final class ImGuiInput {
         io.addKeyEvent(ImGuiKey.ImGuiMod_Shift, (mods & GLFW.GLFW_MOD_SHIFT) != 0);
         io.addKeyEvent(ImGuiKey.ImGuiMod_Alt, (mods & GLFW.GLFW_MOD_ALT) != 0);
         io.addKeyEvent(ImGuiKey.ImGuiMod_Super, (mods & GLFW.GLFW_MOD_SUPER) != 0);
+    }
+
+    public static String keyName(int key) {
+        int mapped = mapKey(key);
+        return mapped == ImGuiKey.None ? "-" : ImGui.getKeyName(mapped);
     }
 
     static int mapKey(int key) {

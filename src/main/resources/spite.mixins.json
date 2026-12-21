@@ -13,8 +13,10 @@
     "KeyboardHandlerMixin",
     "MinecraftMixin",
     "entity.LocalPlayerMixin",
+    "render.GameRendererInvoker",
     "render.GameRendererMixin",
     "render.HudMixin",
-    "render.LightmapRenderStateExtractorMixin"
+    "render.LightmapRenderStateExtractorMixin",
+    "render.NameTagFeatureRendererMixin"
   ]
 }
